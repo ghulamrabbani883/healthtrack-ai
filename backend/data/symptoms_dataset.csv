@@ -1,0 +1,1201 @@
+symptoms,condition
+cough|diarrhea|fever|nausea|stomach_pain|vomiting|weakness,Food Poisoning
+dizziness|dry_mouth|fatigue|headache,Dehydration
+chills|cough|fatigue|fever|headache|skin_rash|sore_throat,Influenza
+bloating|heartburn|nausea|skin_rash|stomach_pain,Acid Reflux
+fatigue|frequent_urination|headache|nasal_congestion|runny_nose|sore_throat,Common Cold
+chest_discomfort|dry_skin|fatigue|itchy_skin|skin_rash|throbbing_headache,Dermatitis
+bloating|difficulty_sleeping|fatigue|headache|restlessness,Tension Headache
+bloating|fever|headache|nasal_congestion|runny_nose|sensitivity_to_smell,Sinusitis
+diarrhea|fatigue|fever|nausea|stomach_pain|throbbing_headache|vomiting,Gastroenteritis
+dizziness|dry_mouth|headache|urinary_burning|weakness,Dehydration
+dizziness|fatigue|frequent_urination|pale_skin|shortness_of_breath|weakness,Anemia
+dry_mouth|nasal_congestion|sneezing|sore_throat,Common Cold
+fatigue|headache|runny_nose|sneezing|sore_throat,Common Cold
+dizziness|dry_mouth|headache,Dehydration
+fatigue|nausea|throbbing_headache,Migraine
+cough|dry_skin|fatigue|sore_throat,Bronchitis
+bloating|chest_discomfort|nausea|stomach_pain,Food Intolerance
+cold_sensitivity|dry_skin|excessive_thirst|fatigue|hair_loss,Hypothyroidism
+fatigue|pale_skin|shortness_of_breath|urinary_urgency|weakness,Anemia
+acid_reflux|bloating|nausea|stomach_pain|urinary_urgency,Acid Reflux
+diarrhea|dizziness|fatigue|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+dry_skin|fatigue|itchy_skin|skin_rash,Skin Allergy
+blurred_vision|dry_mouth|frequent_urination,Diabetes
+cold_sensitivity|fatigue|headache|restlessness,Tension Headache
+chills|cough|fever|headache|itchy_eyes,Influenza
+fatigue|headache|heartburn|light_sensitivity|nausea|throbbing_headache,Migraine
+acid_reflux|dry_mouth|excessive_thirst|fatigue|frequent_urination|weakness,Diabetes
+headache|itchy_eyes|nasal_congestion|restlessness|sneezing,Allergic Rhinitis
+difficulty_sleeping|dizziness|fatigue|headache|restlessness|urinary_urgency,Tension Headache
+headache|nasal_congestion|runny_nose|sneezing|throbbing_headache,Allergic Rhinitis
+diarrhea|fever|headache|nausea|stomach_pain|vomiting,Gastroenteritis
+dizziness|fatigue|weakness,Dehydration
+blurred_vision|cough|excessive_thirst|fatigue|frequent_urination|weakness,Diabetes
+cold_sensitivity|dry_skin|fatigue|itchy_eyes|weakness,Hypothyroidism
+diarrhea|facial_pressure|fatigue|fever|nausea|vomiting,Gastroenteritis
+headache|runny_nose|sneezing|weakness,Allergic Rhinitis
+acid_reflux|heartburn|nausea|pale_skin|stomach_pain,Acid Reflux
+body_ache|chills|cough|fatigue|fever|headache|sore_throat,Influenza
+difficulty_sleeping|dizziness|hair_loss|headache,Tension Headache
+dry_skin|fatigue|frequent_urination|itchy_skin|skin_rash,Skin Allergy
+difficulty_sleeping|excessive_thirst|fatigue|shortness_of_breath|weakness,Insomnia
+body_ache|chills|cough|fatigue|fever|headache|light_sensitivity|sore_throat,Influenza
+difficulty_sleeping|dry_skin|fatigue|skin_rash,Dermatitis
+difficulty_sleeping|dizziness|headache,Tension Headache
+fever|frequent_urination|nausea|pale_skin|urinary_burning|urinary_urgency,Urinary Tract Infection
+body_ache|difficulty_sleeping|fatigue|restlessness,Tension Headache
+dizziness|fatigue|headache,Tension Headache
+cough|fatigue|headache|nasal_congestion|runny_nose|sneezing|sore_throat|stomach_pain,Common Cold
+chills|cough|excessive_thirst|fatigue|headache|nasal_congestion|runny_nose|sneezing|sore_throat,Common Cold
+fatigue|headache|light_sensitivity|nausea|throbbing_headache,Migraine
+cold_sensitivity|fatigue|vomiting|weakness,Hypothyroidism
+dizziness|dry_skin|fatigue|itchy_skin|skin_rash,Dermatitis
+diarrhea|dizziness|fatigue|nausea|stomach_pain,Gastroenteritis
+chest_discomfort|cough|fatigue|fever|hair_loss|sensitivity_to_smell,Bronchitis
+dry_mouth|fatigue|itchy_skin|skin_rash,Dermatitis
+dizziness|fatigue|frequent_urination|headache|restlessness,Tension Headache
+facial_pressure|headache|itchy_eyes|nasal_congestion|runny_nose|sensitivity_to_smell,Sinusitis
+diarrhea|nausea|stomach_pain,Food Poisoning
+difficulty_sleeping|facial_pressure|fever|headache|sensitivity_to_smell,Sinusitis
+acid_reflux|diarrhea|fatigue|fever|nausea|vomiting,Gastroenteritis
+cold_sensitivity|difficulty_sleeping|dizziness|headache|restlessness,Tension Headache
+chest_discomfort|cough|fatigue|fever|shortness_of_breath|weakness,Bronchitis
+chest_discomfort|cough|fatigue|shortness_of_breath,Pneumonia
+body_ache|chills|fatigue,Influenza
+chest_discomfort|cough|fatigue|shortness_of_breath|sore_throat,Bronchitis
+facial_pressure|fever|headache,Sinusitis
+cough|excessive_thirst|fatigue|headache|nasal_congestion|runny_nose|sneezing|sore_throat,Common Cold
+acid_reflux|heartburn|nausea|stomach_pain|urinary_urgency,Acid Reflux
+headache|itchy_eyes|nasal_congestion|runny_nose|skin_rash|sneezing,Allergic Rhinitis
+diarrhea|fatigue|nausea|stomach_pain,Food Intolerance
+acid_reflux|bloating|excessive_thirst|heartburn|sensitivity_to_smell|stomach_pain,Acid Reflux
+cough|fatigue|fever,Bronchitis
+fever|sensitivity_to_smell|stomach_pain|vomiting,Food Poisoning
+blurred_vision|cough|nasal_congestion|runny_nose|sore_throat,Common Cold
+body_ache|chills|fatigue|headache|sore_throat,Influenza
+acid_reflux|bloating|diarrhea|heartburn|nasal_congestion|nausea,Acid Reflux
+blurred_vision|chest_discomfort|chills|cough|fever|shortness_of_breath,Pneumonia
+cough|fatigue|headache|runny_nose|sore_throat,Common Cold
+fever|frequent_urination|shortness_of_breath|urinary_burning|urinary_urgency,Urinary Tract Infection
+blurred_vision|dizziness|dry_mouth|excessive_thirst|fatigue|headache,Dehydration
+diarrhea|fever|nausea|stomach_pain|vomiting,Food Poisoning
+chills|cough|diarrhea|fatigue|fever|shortness_of_breath,Pneumonia
+dizziness|dry_mouth|excessive_thirst|fatigue|frequent_urination|weakness,Dehydration
+body_ache|chills|cough|fatigue|fever|skin_rash|sore_throat,Influenza
+headache|itchy_eyes|nasal_congestion|runny_nose|skin_rash,Allergic Rhinitis
+fever|headache|nasal_congestion,Sinusitis
+fatigue|restlessness|weakness,Insomnia
+chest_discomfort|fatigue|fever|shortness_of_breath|sore_throat|weakness,Bronchitis
+difficulty_sleeping|fatigue|fever|headache|weakness,Insomnia
+dry_skin|fatigue|heartburn|skin_rash,Skin Allergy
+bloating|diarrhea|nausea,Food Intolerance
+acid_reflux|bloating|frequent_urination|heartburn|stomach_pain,Acid Reflux
+fatigue|headache|nausea|throbbing_headache,Migraine
+chills|diarrhea|fatigue|fever|stomach_pain|vomiting,Gastroenteritis
+facial_pressure|fever|headache|nasal_congestion|runny_nose,Sinusitis
+blurred_vision|dry_mouth|excessive_thirst|frequent_urination,Diabetes
+cold_sensitivity|diarrhea|nausea|stomach_pain,Food Intolerance
+frequent_urination|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+dizziness|light_sensitivity|nausea|sore_throat,Migraine
+chest_discomfort|cough|fatigue|fever,Bronchitis
+chills|headache|itchy_eyes|nasal_congestion|runny_nose|sneezing,Allergic Rhinitis
+chest_discomfort|cough|sore_throat,Bronchitis
+cold_sensitivity|dry_skin|fatigue|itchy_skin|weakness,Hypothyroidism
+body_ache|chills|cough|fever|headache|sore_throat,Influenza
+diarrhea|dizziness|dry_mouth|excessive_thirst|fatigue|headache|weakness,Dehydration
+cold_sensitivity|dizziness|dry_skin|hair_loss|weakness,Hypothyroidism
+dry_skin|fatigue|skin_rash,Dermatitis
+body_ache|fatigue|fever|frequent_urination|stomach_pain|urinary_urgency,Urinary Tract Infection
+diarrhea|fever|stomach_pain|vomiting,Food Poisoning
+frequent_urination|stomach_pain|urinary_burning,Urinary Tract Infection
+diarrhea|facial_pressure|fatigue|fever|stomach_pain|vomiting,Gastroenteritis
+dry_mouth|fatigue|headache|heartburn|weakness,Dehydration
+body_ache|chest_discomfort|fatigue|shortness_of_breath|urinary_burning,Bronchitis
+facial_pressure|fever|headache|nasal_congestion|sneezing,Sinusitis
+body_ache|dry_skin|fatigue|itchy_skin|skin_rash,Skin Allergy
+fatigue|headache|restlessness|weakness,Insomnia
+dizziness|fatigue|headache|light_sensitivity|nausea,Migraine
+chest_discomfort|dry_skin|fatigue|fever|hair_loss|shortness_of_breath|sore_throat,Bronchitis
+cold_sensitivity|dry_skin|fatigue|hair_loss|itchy_skin|weakness,Hypothyroidism
+chest_discomfort|chills|cough|fatigue|fever|shortness_of_breath|urinary_burning,Pneumonia
+bloating|diarrhea|fatigue|nausea|stomach_pain|weakness,Food Intolerance
+fever|sore_throat|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+fever|headache|nasal_congestion|runny_nose|sensitivity_to_smell,Sinusitis
+difficulty_sleeping|fatigue|headache|itchy_eyes,Insomnia
+diarrhea|fatigue|fever|vomiting,Gastroenteritis
+chest_discomfort|diarrhea|nausea|stomach_pain|vomiting|weakness,Food Poisoning
+fatigue|headache|restlessness|throbbing_headache,Tension Headache
+chest_discomfort|cough|difficulty_sleeping|fever|throbbing_headache,Bronchitis
+blurred_vision|dry_mouth|fatigue|frequent_urination,Diabetes
+dry_skin|facial_pressure|fatigue|headache|skin_rash,Skin Allergy
+dizziness|nausea|throbbing_headache,Migraine
+blurred_vision|fever|stomach_pain|vomiting|weakness,Food Poisoning
+difficulty_sleeping|dizziness|fatigue|restlessness,Tension Headache
+chest_discomfort|chills|dizziness|fatigue|fever|shortness_of_breath,Pneumonia
+fatigue|headache|restlessness|runny_nose,Insomnia
+fatigue|frequent_urination|itchy_skin|skin_rash,Skin Allergy
+dry_skin|fatigue|frequent_urination|skin_rash,Skin Allergy
+bloating|blurred_vision|heartburn|stomach_pain|urinary_urgency,Acid Reflux
+acid_reflux|bloating|heartburn|nausea|shortness_of_breath,Acid Reflux
+bloating|fever|frequent_urination|sensitivity_to_smell|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+dry_skin|facial_pressure|fatigue|itchy_skin,Dermatitis
+dizziness|fatigue|itchy_skin|skin_rash,Skin Allergy
+diarrhea|nausea|stomach_pain|vomiting,Gastroenteritis
+difficulty_sleeping|dry_skin|fatigue|itchy_skin|skin_rash|vomiting,Skin Allergy
+dry_skin|fatigue|hair_loss|weakness,Hypothyroidism
+bloating|diarrhea|fatigue|nausea|stomach_pain,Food Intolerance
+blurred_vision|difficulty_sleeping|excessive_thirst|frequent_urination|weakness,Diabetes
+blurred_vision|cold_sensitivity|dry_mouth|frequent_urination,Diabetes
+headache|itchy_eyes|runny_nose,Allergic Rhinitis
+bloating|diarrhea|fatigue|sensitivity_to_smell|stomach_pain,Food Intolerance
+bloating|dry_skin|fatigue|itchy_skin,Dermatitis
+difficulty_sleeping|fatigue|headache|nausea|restlessness,Tension Headache
+dry_skin|fatigue|weakness,Hypothyroidism
+chest_discomfort|cough|fatigue|fever|headache,Pneumonia
+fatigue|fever|frequent_urination|urinary_burning|urinary_urgency,Urinary Tract Infection
+acid_reflux|bloating|chills|heartburn|stomach_pain,Acid Reflux
+difficulty_sleeping|dry_skin|fatigue|headache|restlessness,Tension Headache
+diarrhea|fatigue|headache|light_sensitivity|nausea|skin_rash|throbbing_headache,Migraine
+fatigue|itchy_skin|skin_rash|sore_throat,Dermatitis
+difficulty_sleeping|dizziness|fatigue|headache|runny_nose,Tension Headache
+fatigue|headache|restlessness|urinary_urgency|weakness,Insomnia
+cough|frequent_urination|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+fatigue|headache|nausea|restlessness,Insomnia
+dizziness|fatigue|light_sensitivity|nausea|throbbing_headache,Migraine
+dizziness|fatigue|headache|light_sensitivity|nausea|urinary_urgency,Migraine
+dizziness|fatigue|headache|nausea|pale_skin|shortness_of_breath|weakness,Anemia
+body_ache|chills|cough|fever|hair_loss|headache|sore_throat,Influenza
+dizziness|excessive_thirst|headache|weakness,Dehydration
+dry_skin|pale_skin|shortness_of_breath|weakness,Anemia
+cough|headache|nasal_congestion|runny_nose|sneezing|sore_throat|weakness,Common Cold
+cold_sensitivity|fatigue|hair_loss|sore_throat,Hypothyroidism
+fatigue|fever|sneezing|urinary_burning|urinary_urgency,Urinary Tract Infection
+difficulty_sleeping|dizziness|fatigue|headache|restlessness|weakness,Tension Headache
+dizziness|fatigue|headache|light_sensitivity|nausea|pale_skin,Migraine
+chest_discomfort|chills|cough|fatigue|fever,Pneumonia
+itchy_eyes|nasal_congestion|runny_nose|sneezing|stomach_pain,Allergic Rhinitis
+chest_discomfort|cough|diarrhea|dry_skin|fatigue|sore_throat,Bronchitis
+dry_skin|fatigue|heartburn|itchy_skin|skin_rash,Dermatitis
+body_ache|chills|cough|fatigue|restlessness|sore_throat,Influenza
+difficulty_sleeping|dizziness|pale_skin|shortness_of_breath|weakness,Anemia
+cold_sensitivity|dry_skin|fever|hair_loss|weakness,Hypothyroidism
+fatigue|itchy_skin|pale_skin|shortness_of_breath|weakness,Anemia
+chest_discomfort|fatigue|fever|shortness_of_breath,Pneumonia
+diarrhea|difficulty_sleeping|fatigue|headache|restlessness|weakness,Insomnia
+fatigue|headache|light_sensitivity|throbbing_headache,Migraine
+facial_pressure|fever|headache|itchy_skin,Sinusitis
+bloating|diarrhea|dry_skin|fatigue|nausea,Food Intolerance
+fatigue|pale_skin|shortness_of_breath|weakness,Anemia
+acid_reflux|bloating|heartburn|nausea|sore_throat,Acid Reflux
+bloating|diarrhea|itchy_eyes|nasal_congestion|nausea,Food Intolerance
+dizziness|fatigue|urinary_urgency|weakness,Anemia
+blurred_vision|dry_mouth|excessive_thirst|fatigue|weakness,Diabetes
+cough|diarrhea|fatigue|runny_nose|sneezing|sore_throat,Common Cold
+dizziness|dry_mouth|fatigue,Dehydration
+acid_reflux|bloating|body_ache|heartburn|stomach_pain,Acid Reflux
+chills|cough|restlessness|shortness_of_breath,Pneumonia
+cough|fatigue|nasal_congestion|runny_nose|sneezing|sore_throat,Common Cold
+fever|light_sensitivity|urinary_burning|urinary_urgency,Urinary Tract Infection
+facial_pressure|headache|nasal_congestion|runny_nose,Sinusitis
+headache|light_sensitivity|nasal_congestion|nausea|throbbing_headache,Migraine
+dizziness|fatigue|pale_skin|vomiting|weakness,Anemia
+cold_sensitivity|fatigue|fever|sore_throat|urinary_burning|urinary_urgency,Urinary Tract Infection
+dry_skin|fatigue|heartburn|itchy_skin|skin_rash,Skin Allergy
+stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+dizziness|dry_mouth|excessive_thirst|headache|heartburn|weakness,Dehydration
+chest_discomfort|chills|cough|shortness_of_breath,Pneumonia
+dizziness|pale_skin|weakness,Anemia
+blurred_vision|dry_mouth|excessive_thirst|fatigue|light_sensitivity,Diabetes
+blurred_vision|dry_mouth|excessive_thirst|frequent_urination|itchy_skin|sensitivity_to_smell,Diabetes
+fatigue|fever|itchy_skin|skin_rash,Dermatitis
+diarrhea|fever|nausea|stomach_pain|vomiting|weakness,Food Poisoning
+difficulty_sleeping|dizziness|fatigue|pale_skin|shortness_of_breath|weakness,Anemia
+dizziness|fatigue|nausea|vomiting,Gastroenteritis
+bloating|dry_mouth|excessive_thirst|fatigue|headache|weakness,Dehydration
+fatigue|frequent_urination|stomach_pain|urinary_burning,Urinary Tract Infection
+dizziness|headache|nausea|throbbing_headache,Migraine
+diarrhea|dry_skin|fatigue|itchy_skin|skin_rash,Skin Allergy
+headache|light_sensitivity|nausea|throbbing_headache,Migraine
+bloating|blurred_vision|dry_mouth|excessive_thirst|frequent_urination|weakness,Diabetes
+headache|itchy_eyes|nasal_congestion|runny_nose|sneezing|sore_throat,Allergic Rhinitis
+dry_skin|fatigue|itchy_skin|runny_nose|sensitivity_to_smell|skin_rash,Dermatitis
+facial_pressure|headache|runny_nose|sensitivity_to_smell|urinary_burning|urinary_urgency,Sinusitis
+acid_reflux|fever|headache|nasal_congestion,Sinusitis
+facial_pressure|headache|itchy_skin|nasal_congestion|sensitivity_to_smell,Sinusitis
+body_ache|dizziness|fatigue|headache|light_sensitivity|throbbing_headache,Migraine
+bloating|diarrhea|dizziness|fatigue,Food Intolerance
+cold_sensitivity|fatigue|hair_loss|nasal_congestion,Hypothyroidism
+body_ache|cough|fever,Influenza
+chills|fatigue|fever|light_sensitivity|shortness_of_breath,Pneumonia
+dry_skin|fatigue|itchy_skin|pale_skin|skin_rash,Skin Allergy
+difficulty_sleeping|dizziness|headache|restlessness|urinary_urgency,Tension Headache
+chest_discomfort|cough|fever|shortness_of_breath|sore_throat,Bronchitis
+facial_pressure|headache|runny_nose|sneezing,Sinusitis
+dry_skin|fatigue|itchy_skin|weakness,Skin Allergy
+fever|headache|nasal_congestion|sore_throat,Sinusitis
+diarrhea|fatigue|nausea|pale_skin|sneezing|stomach_pain|vomiting,Gastroenteritis
+dizziness|dry_mouth|excessive_thirst|headache|shortness_of_breath|weakness,Dehydration
+blurred_vision|headache|itchy_eyes|nasal_congestion|runny_nose|sneezing,Allergic Rhinitis
+diarrhea|dry_mouth|fever|stomach_pain|vomiting,Food Poisoning
+bloating|dizziness|dry_mouth|excessive_thirst|fatigue|weakness,Dehydration
+diarrhea|dizziness|fatigue|headache|restlessness,Tension Headache
+fever|heartburn|nausea|skin_rash|vomiting,Gastroenteritis
+chills|cough|fever|skin_rash,Influenza
+dizziness|dry_mouth|excessive_thirst|fatigue|headache|nasal_congestion|weakness,Dehydration
+chest_discomfort|cough|fatigue|fever|shortness_of_breath|sore_throat|throbbing_headache,Bronchitis
+hair_loss|headache|nasal_congestion|runny_nose|sneezing,Allergic Rhinitis
+dry_mouth|excessive_thirst|frequent_urination|weakness,Diabetes
+dry_skin|fatigue|frequent_urination|stomach_pain|urinary_urgency,Urinary Tract Infection
+body_ache|chills|cough|fatigue|fever|heartburn|sore_throat|urinary_burning,Influenza
+chest_discomfort|chills|fatigue|fever|shortness_of_breath|sore_throat,Bronchitis
+blurred_vision|excessive_thirst|fatigue|pale_skin|weakness,Diabetes
+diarrhea|fatigue|fever|stomach_pain|vomiting,Gastroenteritis
+bloating|diarrhea|fatigue|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+chest_discomfort|cough|excessive_thirst|fatigue|fever|sore_throat|urinary_urgency,Bronchitis
+dry_mouth|excessive_thirst|light_sensitivity|weakness,Dehydration
+difficulty_sleeping|fatigue|headache|restlessness|urinary_burning,Insomnia
+acid_reflux|cough|fatigue|fever|shortness_of_breath,Pneumonia
+bloating|diarrhea|dry_mouth|fatigue|fever|stomach_pain,Food Intolerance
+fatigue|light_sensitivity|throbbing_headache,Migraine
+diarrhea|nausea|vomiting,Food Poisoning
+bloating|diarrhea|fatigue|skin_rash|stomach_pain,Food Intolerance
+difficulty_sleeping|fatigue|headache|restlessness,Tension Headache
+facial_pressure|headache|sensitivity_to_smell,Sinusitis
+dry_skin|fatigue|itchy_skin|stomach_pain,Skin Allergy
+acid_reflux|difficulty_sleeping|dry_mouth|excessive_thirst|frequent_urination|weakness,Diabetes
+cold_sensitivity|dry_skin|weakness,Hypothyroidism
+frequent_urination|headache|runny_nose|sneezing,Allergic Rhinitis
+headache|itchy_eyes|pale_skin|sneezing,Allergic Rhinitis
+diarrhea|fatigue|frequent_urination|urinary_burning|urinary_urgency,Urinary Tract Infection
+bloating|heartburn|nausea|stomach_pain,Acid Reflux
+headache|itchy_eyes|nasal_congestion|runny_nose,Allergic Rhinitis
+cold_sensitivity|dizziness|fatigue|pale_skin|weakness,Hypothyroidism
+dry_skin|fatigue|itchy_skin|skin_rash|weakness,Skin Allergy
+dizziness|fatigue|pale_skin|shortness_of_breath|sore_throat|weakness,Anemia
+dizziness|fatigue|headache|nausea|throbbing_headache,Migraine
+fatigue|headache|nasal_congestion|nausea|runny_nose|sneezing|sore_throat,Common Cold
+acid_reflux|frequent_urination|nasal_congestion|runny_nose|sneezing,Common Cold
+dizziness|fatigue|headache|nausea|shortness_of_breath|throbbing_headache,Migraine
+acid_reflux|bloating|heartburn|nausea|sneezing|stomach_pain,Acid Reflux
+chest_discomfort|cough|fatigue|fever|nausea,Bronchitis
+fatigue|headache|itchy_skin|runny_nose|skin_rash,Dermatitis
+dizziness|dry_mouth|dry_skin|headache|weakness,Dehydration
+cough|excessive_thirst|nasal_congestion|runny_nose|sneezing|sore_throat,Common Cold
+dizziness|fatigue|pale_skin|runny_nose|shortness_of_breath|weakness,Anemia
+dry_mouth|dry_skin|fatigue|itchy_skin|skin_rash,Skin Allergy
+chills|difficulty_sleeping|headache|restlessness|weakness,Insomnia
+dry_skin|fatigue|itchy_skin|runny_nose|skin_rash,Skin Allergy
+dizziness|dry_mouth|fatigue|headache|weakness,Dehydration
+bloating|dizziness|dry_skin|pale_skin|weakness,Anemia
+difficulty_sleeping|fatigue|headache|restlessness,Insomnia
+acid_reflux|bloating|frequent_urination|heartburn|nausea|stomach_pain,Acid Reflux
+chills|diarrhea|nausea|stomach_pain|vomiting|weakness,Food Poisoning
+bloating|heartburn|sensitivity_to_smell|skin_rash|stomach_pain,Acid Reflux
+diarrhea|nausea|stomach_pain|vomiting,Food Poisoning
+body_ache|chills|cough|headache|sore_throat,Influenza
+cold_sensitivity|dry_skin|fatigue|hair_loss|weakness,Hypothyroidism
+acid_reflux|bloating|cold_sensitivity|diarrhea|fatigue|nausea|stomach_pain,Food Intolerance
+difficulty_sleeping|fatigue|fever|headache|restlessness,Insomnia
+acid_reflux|dizziness|fatigue|pale_skin|shortness_of_breath|weakness,Anemia
+diarrhea|fever|nausea|stomach_pain|weakness,Food Poisoning
+dizziness|dry_mouth|excessive_thirst|skin_rash|throbbing_headache|weakness,Dehydration
+facial_pressure|fever|headache|sensitivity_to_smell,Sinusitis
+chest_discomfort|cough|fatigue|light_sensitivity|shortness_of_breath,Pneumonia
+diarrhea|fever|vomiting,Food Poisoning
+blurred_vision|fatigue|frequent_urination,Diabetes
+dizziness|dry_mouth|excessive_thirst|headache,Dehydration
+fatigue|frequent_urination|shortness_of_breath|stomach_pain|urinary_burning,Urinary Tract Infection
+body_ache|chills|cough|fatigue|fever|headache,Influenza
+body_ache|chills|fever|headache,Influenza
+dizziness|fatigue|pale_skin|runny_nose,Anemia
+chest_discomfort|cough|fatigue|fever|shortness_of_breath|weakness,Pneumonia
+nasal_congestion|runny_nose|sneezing|sore_throat,Common Cold
+bloating|diarrhea|fatigue|nausea|skin_rash,Food Intolerance
+acid_reflux|diarrhea|fever|nausea|stomach_pain|vomiting|weakness,Food Poisoning
+chest_discomfort|dizziness|fatigue|headache|light_sensitivity|nausea|throbbing_headache,Migraine
+diarrhea|fatigue|nausea|restlessness|stomach_pain|vomiting,Gastroenteritis
+cold_sensitivity|dry_skin|fatigue|weakness,Hypothyroidism
+difficulty_sleeping|dry_mouth|fatigue|headache|restlessness|shortness_of_breath,Insomnia
+blurred_vision|difficulty_sleeping|dry_mouth|excessive_thirst|fatigue|frequent_urination|weakness,Diabetes
+diarrhea|sneezing|stomach_pain|vomiting|weakness,Food Poisoning
+dry_skin|fatigue|hair_loss|stomach_pain|weakness,Hypothyroidism
+facial_pressure|fatigue|fever|headache|sensitivity_to_smell,Sinusitis
+bloating|diarrhea|fatigue|nausea|stomach_pain|vomiting,Food Intolerance
+itchy_eyes|nasal_congestion|runny_nose,Allergic Rhinitis
+cold_sensitivity|diarrhea|dry_skin|fatigue|skin_rash,Dermatitis
+excessive_thirst|headache|itchy_eyes|sneezing,Allergic Rhinitis
+cold_sensitivity|fatigue|hair_loss|throbbing_headache|weakness,Hypothyroidism
+cold_sensitivity|dizziness|light_sensitivity|nausea|throbbing_headache,Migraine
+facial_pressure|fever|headache|runny_nose|sensitivity_to_smell,Sinusitis
+chills|cough|fatigue|frequent_urination|hair_loss|shortness_of_breath,Pneumonia
+diarrhea|dry_skin|fever|nausea|vomiting,Gastroenteritis
+cough|fatigue|headache|nasal_congestion|sneezing|sore_throat,Common Cold
+fatigue|headache|sneezing|sore_throat,Common Cold
+difficulty_sleeping|headache|nasal_congestion|restlessness,Tension Headache
+chills|fatigue|itchy_skin|skin_rash,Dermatitis
+acid_reflux|bloating|heartburn|light_sensitivity|nausea|stomach_pain,Acid Reflux
+cold_sensitivity|fatigue|hair_loss|heartburn,Hypothyroidism
+chills|cough|fatigue|shortness_of_breath|weakness,Pneumonia
+dry_skin|fatigue|itchy_eyes|skin_rash,Dermatitis
+cough|fatigue|headache|nasal_congestion|runny_nose|sneezing|sore_throat,Common Cold
+diarrhea|nausea|stomach_pain|vomiting|weakness,Food Poisoning
+fever|nausea|stomach_pain|urinary_urgency|vomiting,Gastroenteritis
+cold_sensitivity|dizziness|fatigue|pale_skin|weakness,Anemia
+dizziness|dry_skin|fatigue|itchy_skin|pale_skin|weakness,Anemia
+dry_skin|fatigue|skin_rash,Skin Allergy
+heartburn|nausea|stomach_pain,Acid Reflux
+cold_sensitivity|dry_skin|fatigue|shortness_of_breath|weakness,Hypothyroidism
+bloating|fatigue|heartburn|nausea|stomach_pain,Food Intolerance
+difficulty_sleeping|fatigue|headache|weakness,Insomnia
+chills|diarrhea|fatigue|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+headache|light_sensitivity|throbbing_headache,Migraine
+dizziness|fatigue|light_sensitivity|nausea,Migraine
+nasal_congestion|runny_nose|sneezing,Common Cold
+difficulty_sleeping|dizziness|fatigue|headache|restlessness|runny_nose,Tension Headache
+fever|itchy_eyes|nasal_congestion|runny_nose|sneezing,Allergic Rhinitis
+cold_sensitivity|cough|headache|runny_nose|sneezing|sore_throat|vomiting,Common Cold
+difficulty_sleeping|dizziness|fatigue|headache|light_sensitivity|restlessness,Tension Headache
+chills|fatigue|fever|headache|sore_throat,Influenza
+dizziness|fatigue|pale_skin|restlessness|shortness_of_breath|weakness,Anemia
+nasal_congestion|runny_nose|sore_throat,Common Cold
+bloating|diarrhea|nausea|stomach_pain|urinary_urgency,Food Intolerance
+chest_discomfort|chills|cough|fever|shortness_of_breath,Pneumonia
+chest_discomfort|fatigue|fever|itchy_eyes|shortness_of_breath,Bronchitis
+fatigue|shortness_of_breath|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+difficulty_sleeping|fatigue|headache|heartburn|weakness,Insomnia
+dry_skin|fatigue|itchy_skin|skin_rash|urinary_urgency|vomiting,Dermatitis
+body_ache|chills|fatigue|fever|headache,Influenza
+fatigue|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+dry_skin|fatigue|heartburn|weakness,Hypothyroidism
+blurred_vision|fatigue|frequent_urination|weakness,Diabetes
+dry_skin|headache|itchy_eyes|runny_nose|sneezing,Allergic Rhinitis
+cough|dry_skin|fatigue|itchy_skin,Dermatitis
+fatigue|headache|itchy_eyes|restlessness,Insomnia
+fatigue|headache|itchy_eyes|nasal_congestion|runny_nose|sneezing,Allergic Rhinitis
+itchy_eyes|nasal_congestion|sneezing,Allergic Rhinitis
+acid_reflux|blurred_vision|heartburn|nausea|sore_throat|stomach_pain,Acid Reflux
+diarrhea|fever|headache|nasal_congestion|runny_nose|sensitivity_to_smell,Sinusitis
+dizziness|fatigue|headache|restlessness,Tension Headache
+difficulty_sleeping|frequent_urination|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+bloating|difficulty_sleeping|dizziness|fever|headache|restlessness,Tension Headache
+fatigue|pale_skin|shortness_of_breath,Anemia
+diarrhea|difficulty_sleeping|nausea|vomiting|weakness,Food Poisoning
+bloating|cough|diarrhea|fatigue|nausea|stomach_pain,Food Intolerance
+dry_mouth|dry_skin|pale_skin|shortness_of_breath|weakness,Anemia
+blurred_vision|fatigue|frequent_urination|runny_nose,Diabetes
+fatigue|headache|runny_nose|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+body_ache|cough|fatigue|fever|headache|sore_throat,Influenza
+chills|cold_sensitivity|dry_skin|fatigue|hair_loss,Hypothyroidism
+bloating|body_ache|chills|cough|excessive_thirst|fatigue|fever|headache|sore_throat,Influenza
+chills|dizziness|dry_mouth|excessive_thirst|fatigue|throbbing_headache,Dehydration
+fatigue|itchy_skin|nausea|skin_rash,Skin Allergy
+difficulty_sleeping|dizziness|fatigue|headache,Tension Headache
+fever|frequent_urination|stomach_pain|urinary_burning,Urinary Tract Infection
+dizziness|fatigue|nausea|throbbing_headache,Migraine
+acid_reflux|bloating|nausea|pale_skin|stomach_pain,Acid Reflux
+diarrhea|dry_skin|fatigue|hair_loss|itchy_skin|skin_rash,Dermatitis
+difficulty_sleeping|dizziness|headache|restlessness|shortness_of_breath,Tension Headache
+acid_reflux|bloating|frequent_urination|heartburn|nausea,Acid Reflux
+blurred_vision|dry_mouth|excessive_thirst,Diabetes
+bloating|body_ache|cold_sensitivity|nausea|stomach_pain,Food Intolerance
+acid_reflux|bloating|cough|heartburn|nausea|stomach_pain,Acid Reflux
+chills|dry_skin|fatigue|skin_rash,Dermatitis
+chills|cough|dry_mouth|fever|shortness_of_breath,Pneumonia
+dry_skin|fatigue|itchy_eyes|itchy_skin,Dermatitis
+acid_reflux|heartburn|itchy_skin|nausea|stomach_pain,Acid Reflux
+bloating|body_ache|chills|cough|fever|headache,Influenza
+dry_skin|fatigue|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+cough|fatigue|fever|shortness_of_breath,Pneumonia
+blurred_vision|cold_sensitivity|dry_mouth|excessive_thirst|frequent_urination|weakness,Diabetes
+bloating|dry_skin|fatigue|itchy_skin|skin_rash,Skin Allergy
+headache|itchy_eyes|nasal_congestion|runny_nose|sneezing,Allergic Rhinitis
+chest_discomfort|diarrhea|nausea|stomach_pain,Food Intolerance
+blurred_vision|dry_mouth|excessive_thirst|fatigue|frequent_urination|urinary_burning|weakness,Diabetes
+fatigue|light_sensitivity|nausea,Migraine
+acid_reflux|heartburn|nausea|stomach_pain|vomiting,Acid Reflux
+dry_skin|fatigue|itchy_skin|skin_rash|vomiting,Skin Allergy
+difficulty_sleeping|dizziness|fatigue,Tension Headache
+dry_mouth|excessive_thirst|fatigue|frequent_urination|weakness,Diabetes
+headache|itchy_eyes|light_sensitivity|runny_nose|sneezing,Allergic Rhinitis
+acid_reflux|heartburn|nausea|stomach_pain,Acid Reflux
+chills|cough|fatigue|nausea|shortness_of_breath,Pneumonia
+cough|fatigue|fever|sore_throat|urinary_urgency,Bronchitis
+itchy_eyes|nausea|stomach_pain|vomiting,Food Poisoning
+blurred_vision|dizziness|excessive_thirst|fatigue|frequent_urination,Diabetes
+headache|light_sensitivity|nasal_congestion|runny_nose|sneezing,Allergic Rhinitis
+body_ache|chills|cough|difficulty_sleeping|fatigue|fever|headache|sore_throat,Influenza
+cold_sensitivity|cough|dry_skin|fatigue|weakness,Hypothyroidism
+dizziness|dry_mouth|excessive_thirst|fatigue|headache,Dehydration
+cold_sensitivity|dry_skin|excessive_thirst|hair_loss|nasal_congestion|weakness,Hypothyroidism
+cough|fatigue|runny_nose|skin_rash|sneezing|sore_throat|urinary_burning,Common Cold
+diarrhea|headache|itchy_eyes|nasal_congestion|runny_nose|sneezing,Allergic Rhinitis
+chest_discomfort|cough|fatigue|fever|sore_throat,Bronchitis
+chills|fatigue|itchy_skin|light_sensitivity|nausea|throbbing_headache,Migraine
+chills|difficulty_sleeping|headache|restlessness,Tension Headache
+acid_reflux|bloating|cold_sensitivity|heartburn|stomach_pain,Acid Reflux
+blurred_vision|difficulty_sleeping|dizziness|fatigue|restlessness,Tension Headache
+difficulty_sleeping|fatigue|headache|restlessness|shortness_of_breath,Tension Headache
+headache|nausea|throbbing_headache,Migraine
+fatigue|frequent_urination|urinary_burning|urinary_urgency,Urinary Tract Infection
+body_ache|chills|cough|fatigue,Influenza
+bloating|heartburn|nausea|restlessness|stomach_pain,Acid Reflux
+difficulty_sleeping|dizziness|fatigue|headache|restlessness|weakness,Insomnia
+chest_discomfort|fever|frequent_urination|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+cold_sensitivity|dry_skin|fatigue|frequent_urination|weakness,Hypothyroidism
+cough|fatigue|frequent_urination|stomach_pain|urinary_burning,Urinary Tract Infection
+dry_skin|fatigue|frequent_urination|itchy_skin|skin_rash|urinary_burning,Skin Allergy
+dizziness|pale_skin|shortness_of_breath|sore_throat|weakness,Anemia
+cold_sensitivity|dry_skin|fatigue|hair_loss|headache|shortness_of_breath|weakness,Hypothyroidism
+dry_mouth|excessive_thirst|fatigue|frequent_urination,Diabetes
+body_ache|cough|fever|nausea,Influenza
+pale_skin|shortness_of_breath|weakness,Anemia
+cold_sensitivity|dry_skin|fatigue|hair_loss|restlessness,Hypothyroidism
+body_ache|headache|itchy_eyes|runny_nose|shortness_of_breath|sneezing,Allergic Rhinitis
+acid_reflux|fatigue|itchy_skin|pale_skin|skin_rash,Dermatitis
+fatigue|frequent_urination|itchy_skin|skin_rash,Dermatitis
+body_ache|difficulty_sleeping|dizziness|fatigue|restlessness,Tension Headache
+headache|light_sensitivity|nausea|urinary_burning,Migraine
+fever|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+difficulty_sleeping|headache|restlessness,Insomnia
+difficulty_sleeping|dizziness|headache|restlessness,Tension Headache
+bloating|diarrhea|frequent_urination|nausea|stomach_pain,Food Intolerance
+chest_discomfort|chills|fatigue|fever|restlessness|shortness_of_breath,Pneumonia
+fever|nausea|sensitivity_to_smell|vomiting,Gastroenteritis
+chills|cough|excessive_thirst|fatigue|fever|shortness_of_breath|stomach_pain,Pneumonia
+dizziness|facial_pressure|fatigue|shortness_of_breath|urinary_urgency|weakness,Anemia
+bloating|body_ache|fatigue|nausea|stomach_pain,Food Intolerance
+blurred_vision|fatigue|frequent_urination|heartburn|pale_skin|weakness,Diabetes
+difficulty_sleeping|dizziness|headache|itchy_eyes|restlessness,Tension Headache
+dry_skin|fatigue|hair_loss|itchy_skin,Dermatitis
+blurred_vision|dry_skin|fatigue|itchy_skin|skin_rash,Dermatitis
+blurred_vision|cold_sensitivity|dry_skin|fatigue|weakness,Hypothyroidism
+fatigue|urinary_burning|urinary_urgency,Urinary Tract Infection
+chest_discomfort|fatigue|itchy_skin|skin_rash|stomach_pain,Dermatitis
+headache|light_sensitivity|nausea,Migraine
+cold_sensitivity|dry_skin|fatigue|fever|hair_loss|weakness,Hypothyroidism
+headache|heartburn|nasal_congestion|runny_nose|sneezing|urinary_burning,Allergic Rhinitis
+body_ache|cough|fever|sore_throat,Influenza
+body_ache|chills|cough|fever|sore_throat,Influenza
+headache|nasal_congestion|runny_nose|sensitivity_to_smell|sneezing,Allergic Rhinitis
+headache|nasal_congestion|runny_nose|sneezing|sore_throat,Common Cold
+dizziness|dry_mouth|fatigue|itchy_skin|weakness,Dehydration
+chest_discomfort|headache|itchy_eyes|nasal_congestion|pale_skin|runny_nose,Allergic Rhinitis
+acid_reflux|bloating|heartburn|nausea,Acid Reflux
+cold_sensitivity|heartburn|nausea|stomach_pain|throbbing_headache,Acid Reflux
+dizziness|fatigue|frequent_urination|headache|light_sensitivity|throbbing_headache,Migraine
+chills|cough|fatigue|fever|shortness_of_breath|vomiting,Pneumonia
+headache|itchy_eyes|nasal_congestion|runny_nose|urinary_burning,Allergic Rhinitis
+difficulty_sleeping|pale_skin|shortness_of_breath|weakness,Anemia
+difficulty_sleeping|itchy_eyes|nasal_congestion|runny_nose|sneezing,Allergic Rhinitis
+diarrhea|fatigue|headache|nausea|stomach_pain|vomiting,Gastroenteritis
+dizziness|fatigue|pale_skin|shortness_of_breath|urinary_burning|weakness,Anemia
+chills|cough|fever|headache,Influenza
+body_ache|chills|cough|fever,Influenza
+bloating|diarrhea|fatigue|itchy_eyes|nausea|stomach_pain,Food Intolerance
+body_ache|fatigue|fever|headache,Influenza
+acid_reflux|bloating|frequent_urination|heartburn|nausea|weakness,Acid Reflux
+dry_mouth|fatigue|itchy_skin|skin_rash|urinary_urgency,Dermatitis
+dry_skin|fatigue|itchy_eyes|itchy_skin,Skin Allergy
+diarrhea|excessive_thirst|fever|nausea|stomach_pain|vomiting|weakness,Food Poisoning
+fatigue|headache|itchy_eyes|restlessness|weakness,Insomnia
+cold_sensitivity|dry_skin|fatigue|hair_loss|sneezing|weakness,Hypothyroidism
+acid_reflux|heartburn|light_sensitivity|nausea|stomach_pain,Acid Reflux
+headache|itchy_eyes|runny_nose|sneezing,Allergic Rhinitis
+difficulty_sleeping|pale_skin|restlessness|weakness,Insomnia
+difficulty_sleeping|fatigue|headache|light_sensitivity|restlessness|weakness,Insomnia
+difficulty_sleeping|dizziness|fatigue|headache|restlessness,Tension Headache
+blurred_vision|chest_discomfort|chills|cough|fatigue|shortness_of_breath,Pneumonia
+acid_reflux|bloating|heartburn|nausea|sensitivity_to_smell|skin_rash|stomach_pain,Acid Reflux
+chest_discomfort|headache|nasal_congestion|runny_nose|sneezing,Allergic Rhinitis
+cough|fatigue|headache|light_sensitivity|nasal_congestion|sneezing|sore_throat,Common Cold
+difficulty_sleeping|fatigue|restlessness|vomiting,Tension Headache
+blurred_vision|excessive_thirst|fatigue|frequent_urination|stomach_pain,Diabetes
+chest_discomfort|diarrhea|nausea|stomach_pain|vomiting,Gastroenteritis
+fever|nausea|stomach_pain|vomiting|weakness,Food Poisoning
+chest_discomfort|difficulty_sleeping|fatigue|restlessness|weakness,Insomnia
+difficulty_sleeping|fatigue|headache|restlessness|urinary_urgency,Insomnia
+body_ache|cough|fatigue|fever|sore_throat,Influenza
+bloating|body_ache|diarrhea|fatigue|nausea|stomach_pain,Food Intolerance
+diarrhea|difficulty_sleeping|dry_skin|fatigue|itchy_skin|skin_rash,Skin Allergy
+chills|cough|fatigue|fever|sore_throat,Influenza
+facial_pressure|headache|light_sensitivity|nausea|throbbing_headache,Migraine
+difficulty_sleeping|dry_mouth|headache|restlessness|weakness,Insomnia
+chills|fever|shortness_of_breath,Pneumonia
+chest_discomfort|chills|cough|diarrhea|fatigue|shortness_of_breath,Pneumonia
+chest_discomfort|cough|fatigue|fever|urinary_burning,Bronchitis
+dry_skin|excessive_thirst|fatigue|itchy_skin,Dermatitis
+fatigue|fever|nasal_congestion|nausea|stomach_pain|vomiting,Gastroenteritis
+acid_reflux|body_ache|chills|cough|fatigue|sore_throat,Influenza
+fatigue|shortness_of_breath|vomiting|weakness,Anemia
+fever|headache|light_sensitivity|nausea|throbbing_headache,Migraine
+diarrhea|facial_pressure|fever|nausea|stomach_pain|vomiting|weakness,Food Poisoning
+cough|fatigue|runny_nose|sneezing|sore_throat|stomach_pain,Common Cold
+acid_reflux|bloating|nausea|stomach_pain,Acid Reflux
+diarrhea|dry_mouth|excessive_thirst|fatigue|headache|weakness,Dehydration
+diarrhea|itchy_eyes|nausea|sneezing|stomach_pain|vomiting,Gastroenteritis
+facial_pressure|fever|nasal_congestion|runny_nose|sensitivity_to_smell,Sinusitis
+heartburn|nausea|skin_rash|stomach_pain,Acid Reflux
+diarrhea|fever|stomach_pain|vomiting|weakness,Food Poisoning
+chest_discomfort|cough|fatigue|fever|sensitivity_to_smell,Bronchitis
+diarrhea|hair_loss|nausea|stomach_pain,Food Intolerance
+dry_skin|facial_pressure|fatigue|itchy_skin|skin_rash,Dermatitis
+bloating|diarrhea|nausea|shortness_of_breath|stomach_pain,Food Intolerance
+chest_discomfort|cough|fatigue|fever|nasal_congestion|sore_throat,Bronchitis
+cold_sensitivity|diarrhea|stomach_pain|vomiting|weakness,Food Poisoning
+difficulty_sleeping|fatigue|headache|restlessness|shortness_of_breath,Insomnia
+headache|runny_nose|sneezing,Allergic Rhinitis
+diarrhea|fever|headache|light_sensitivity|stomach_pain|vomiting|weakness,Food Poisoning
+cold_sensitivity|cough|fatigue|headache|nasal_congestion|runny_nose|sneezing|sore_throat,Common Cold
+facial_pressure|headache|itchy_eyes|nasal_congestion|runny_nose,Allergic Rhinitis
+dizziness|dry_mouth|excessive_thirst|fatigue|headache|throbbing_headache|weakness,Dehydration
+difficulty_sleeping|dizziness|fatigue|shortness_of_breath,Tension Headache
+difficulty_sleeping|fatigue|headache|restlessness|vomiting,Tension Headache
+dry_mouth|excessive_thirst|fatigue|frequent_urination|itchy_eyes|weakness,Diabetes
+chills|fatigue|hair_loss|pale_skin|shortness_of_breath|weakness,Anemia
+difficulty_sleeping|dizziness|fatigue|light_sensitivity|nausea|throbbing_headache,Migraine
+dizziness|dry_mouth|excessive_thirst|pale_skin,Dehydration
+dizziness|fatigue|weakness,Anemia
+cold_sensitivity|fever|nausea|stomach_pain|vomiting|weakness,Food Poisoning
+fatigue|frequent_urination|urinary_burning,Urinary Tract Infection
+bloating|itchy_skin|nausea|stomach_pain,Food Intolerance
+dry_mouth|fatigue|shortness_of_breath|weakness,Anemia
+cough|dry_skin|fatigue|weakness,Hypothyroidism
+difficulty_sleeping|fatigue|headache|nasal_congestion|weakness,Insomnia
+diarrhea|fever|frequent_urination|stomach_pain|vomiting,Food Poisoning
+acid_reflux|headache|heartburn|nausea|restlessness,Acid Reflux
+bloating|cough|diarrhea|fatigue|nausea,Food Intolerance
+fatigue|frequent_urination|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+diarrhea|fatigue|fever|shortness_of_breath,Pneumonia
+chills|difficulty_sleeping|fatigue|restlessness|weakness,Insomnia
+cough|fatigue|fever|nausea|shortness_of_breath,Pneumonia
+body_ache|chills|fatigue|fever|headache|sore_throat,Influenza
+chest_discomfort|cough|fatigue|fever|shortness_of_breath|sore_throat,Bronchitis
+chest_discomfort|headache|itchy_eyes|nasal_congestion|runny_nose,Allergic Rhinitis
+blurred_vision|dry_mouth|excessive_thirst|fatigue|frequent_urination|weakness,Diabetes
+itchy_eyes|nasal_congestion|pale_skin|runny_nose,Allergic Rhinitis
+chest_discomfort|cough|fatigue|fever|stomach_pain,Bronchitis
+fatigue|nasal_congestion|pale_skin|shortness_of_breath|weakness,Anemia
+diarrhea|fatigue|heartburn|vomiting,Gastroenteritis
+facial_pressure|fever|headache|nasal_congestion|restlessness|runny_nose|sensitivity_to_smell|urinary_burning,Sinusitis
+bloating|fatigue|stomach_pain,Food Intolerance
+dry_mouth|excessive_thirst|weakness,Dehydration
+bloating|diarrhea|dizziness|fatigue|stomach_pain|vomiting,Food Intolerance
+blurred_vision|excessive_thirst|facial_pressure|fatigue|frequent_urination|weakness,Diabetes
+difficulty_sleeping|dizziness|dry_skin|headache|restlessness,Tension Headache
+diarrhea|dizziness|fever|nausea|stomach_pain|urinary_burning|vomiting,Gastroenteritis
+cough|headache|runny_nose|sneezing|sore_throat,Common Cold
+diarrhea|fatigue|nausea|vomiting,Gastroenteritis
+dry_skin|fatigue|itchy_skin|vomiting,Dermatitis
+acid_reflux|bloating|stomach_pain,Acid Reflux
+chest_discomfort|cold_sensitivity|dry_skin|weakness,Hypothyroidism
+cold_sensitivity|cough|dry_skin|excessive_thirst|fatigue|hair_loss,Hypothyroidism
+chest_discomfort|fatigue|fever|pale_skin|shortness_of_breath|sore_throat,Bronchitis
+acid_reflux|bloating|heartburn|nausea|sneezing,Acid Reflux
+chest_discomfort|cough|fatigue|heartburn|shortness_of_breath|sore_throat,Bronchitis
+fatigue|fever|frequent_urination|itchy_skin|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+diarrhea|fatigue|nausea|sneezing|stomach_pain,Food Intolerance
+body_ache|chills|cough|fever|headache|nausea|sore_throat,Influenza
+nausea|stomach_pain|vomiting|weakness,Food Poisoning
+chest_discomfort|chills|difficulty_sleeping|fatigue|fever|shortness_of_breath|sneezing,Pneumonia
+difficulty_sleeping|facial_pressure|headache|restlessness|weakness,Insomnia
+dry_skin|facial_pressure|fever|headache|nasal_congestion|runny_nose|sneezing,Sinusitis
+blurred_vision|dizziness|light_sensitivity|nausea|throbbing_headache,Migraine
+chills|cough|fever|sensitivity_to_smell|sneezing,Influenza
+chest_discomfort|cough|fever|shortness_of_breath,Bronchitis
+difficulty_sleeping|dizziness|fatigue|restlessness|runny_nose,Tension Headache
+dry_skin|fatigue|itchy_skin|skin_rash|urinary_urgency,Dermatitis
+difficulty_sleeping|dizziness|fatigue|hair_loss|headache|restlessness,Tension Headache
+facial_pressure|fever|headache|runny_nose,Sinusitis
+bloating|diarrhea|fatigue|stomach_pain,Food Intolerance
+blurred_vision|excessive_thirst|fatigue|frequent_urination,Diabetes
+blurred_vision|fatigue|fever|frequent_urination|urinary_burning|urinary_urgency,Urinary Tract Infection
+bloating|diarrhea|fatigue,Food Intolerance
+difficulty_sleeping|dizziness|fatigue|headache|nausea|restlessness,Tension Headache
+facial_pressure|headache|nasal_congestion|runny_nose|sensitivity_to_smell,Sinusitis
+chest_discomfort|cough|fatigue|fever|shortness_of_breath,Bronchitis
+cough|headache|sneezing|sore_throat,Common Cold
+diarrhea|nausea|stomach_pain,Food Intolerance
+chills|cough|fatigue|fever,Pneumonia
+cough|dry_skin|fatigue|itchy_skin|skin_rash,Dermatitis
+body_ache|chest_discomfort|cough|fatigue|fever|sneezing|sore_throat,Bronchitis
+difficulty_sleeping|fatigue|hair_loss|headache|pale_skin|restlessness|weakness,Insomnia
+chest_discomfort|cough|shortness_of_breath,Bronchitis
+chest_discomfort|diarrhea|fatigue|nausea|stomach_pain,Food Intolerance
+fever|headache|itchy_eyes|nasal_congestion|runny_nose|sensitivity_to_smell,Sinusitis
+dry_mouth|excessive_thirst|facial_pressure|fatigue|frequent_urination|weakness,Diabetes
+bloating|diarrhea|fatigue|nausea,Food Intolerance
+body_ache|chills|cough|dry_mouth|fatigue|fever|headache|sore_throat,Influenza
+facial_pressure|fever|nasal_congestion,Sinusitis
+itchy_eyes|nasal_congestion|sneezing|throbbing_headache,Allergic Rhinitis
+chest_discomfort|cough|diarrhea|fatigue|shortness_of_breath,Pneumonia
+chest_discomfort|cough|fever|pale_skin|shortness_of_breath|urinary_burning,Pneumonia
+facial_pressure|fever|frequent_urination|urinary_urgency,Urinary Tract Infection
+chest_discomfort|cough|fatigue|fever|hair_loss|sore_throat,Bronchitis
+nausea|shortness_of_breath|stomach_pain|vomiting|weakness,Food Poisoning
+cold_sensitivity|fatigue|hair_loss|runny_nose|weakness,Hypothyroidism
+fever|frequent_urination|hair_loss|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+chest_discomfort|cough|fever,Pneumonia
+cough|headache|runny_nose|sneezing,Common Cold
+body_ache|fever|headache,Influenza
+dizziness|dry_mouth|excessive_thirst|fever|headache,Dehydration
+cold_sensitivity|itchy_eyes|light_sensitivity|nasal_congestion|runny_nose|sneezing,Allergic Rhinitis
+fatigue|itchy_skin|pale_skin|skin_rash,Skin Allergy
+facial_pressure|nasal_congestion|sensitivity_to_smell|urinary_urgency,Sinusitis
+fever|itchy_skin|nausea|stomach_pain|vomiting|weakness,Food Poisoning
+bloating|diarrhea|dizziness|nausea|stomach_pain,Food Intolerance
+acid_reflux|dry_mouth|heartburn|nausea|stomach_pain,Acid Reflux
+cough|nasal_congestion|runny_nose|sore_throat,Common Cold
+diarrhea|dry_mouth|excessive_thirst|fatigue|frequent_urination|weakness,Diabetes
+blurred_vision|dry_mouth|fatigue|frequent_urination|sore_throat,Diabetes
+cold_sensitivity|dry_skin|hair_loss|weakness,Hypothyroidism
+excessive_thirst|facial_pressure|fever|nasal_congestion|runny_nose|sensitivity_to_smell,Sinusitis
+diarrhea|fever|nausea|shortness_of_breath|stomach_pain|vomiting,Gastroenteritis
+dizziness|fatigue|pale_skin,Anemia
+body_ache|difficulty_sleeping|fatigue|headache|weakness,Insomnia
+body_ache|diarrhea|fatigue|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+acid_reflux|bloating|fever|heartburn|nausea|stomach_pain|urinary_urgency,Acid Reflux
+dizziness|fatigue|headache|nausea|sensitivity_to_smell|throbbing_headache|urinary_burning,Migraine
+cough|dry_mouth|dry_skin|fatigue|hair_loss,Hypothyroidism
+facial_pressure|headache|nasal_congestion|sensitivity_to_smell,Sinusitis
+acid_reflux|bloating|heartburn|nausea|stomach_pain|weakness,Acid Reflux
+diarrhea|dry_mouth|fatigue|fever|nausea,Gastroenteritis
+cold_sensitivity|dry_skin|fatigue|runny_nose|weakness,Hypothyroidism
+chest_discomfort|fatigue|fever|sore_throat,Bronchitis
+fever|nasal_congestion|runny_nose|sneezing|sore_throat,Common Cold
+fatigue|fever|frequent_urination|stomach_pain|urinary_urgency,Urinary Tract Infection
+dizziness|fatigue|sensitivity_to_smell|shortness_of_breath|weakness,Anemia
+headache|itchy_eyes|sneezing,Allergic Rhinitis
+body_ache|cough|fever|headache|sore_throat,Influenza
+dizziness|headache|light_sensitivity|nausea|throbbing_headache,Migraine
+blurred_vision|dry_skin|fatigue|itchy_skin,Dermatitis
+chills|difficulty_sleeping|fatigue|light_sensitivity|nausea|throbbing_headache,Migraine
+dizziness|dry_mouth|fatigue|throbbing_headache,Dehydration
+diarrhea|fatigue|nausea|stomach_pain,Gastroenteritis
+dizziness|dry_mouth|excessive_thirst|fatigue|headache|sore_throat|weakness,Dehydration
+facial_pressure|fever|headache|nasal_congestion|runny_nose|sensitivity_to_smell,Sinusitis
+dizziness|dry_mouth|excessive_thirst|fatigue|weakness,Dehydration
+cold_sensitivity|dry_skin|hair_loss,Hypothyroidism
+dizziness|fatigue|pale_skin|shortness_of_breath,Anemia
+cough|headache|itchy_eyes|sneezing,Allergic Rhinitis
+dry_mouth|headache|sneezing|urinary_urgency|weakness,Dehydration
+dizziness|dry_mouth|excessive_thirst|weakness,Dehydration
+acid_reflux|bloating|heartburn|nausea|stomach_pain,Acid Reflux
+diarrhea|fever|stomach_pain|vomiting,Gastroenteritis
+blurred_vision|dry_mouth|excessive_thirst|frequent_urination|vomiting,Diabetes
+fatigue|fever|frequent_urination|stomach_pain|urinary_burning,Urinary Tract Infection
+diarrhea|facial_pressure|fever|headache,Sinusitis
+diarrhea|fatigue|nasal_congestion|nausea|stomach_pain|vomiting,Gastroenteritis
+acid_reflux|fatigue|fever|nausea|vomiting,Gastroenteritis
+body_ache|chills|cold_sensitivity|sore_throat,Influenza
+body_ache|dry_skin|fatigue|itchy_skin,Dermatitis
+dizziness|excessive_thirst|fatigue|headache|weakness,Dehydration
+diarrhea|fatigue|nausea|pale_skin|stomach_pain,Food Intolerance
+fatigue|fever|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+dry_skin|fatigue|itchy_skin|sneezing,Skin Allergy
+body_ache|cough|fatigue|fever|headache,Influenza
+diarrhea|fever|nausea|vomiting,Gastroenteritis
+dry_skin|fatigue|itchy_skin|pale_skin|sneezing,Skin Allergy
+dry_skin|fatigue|itchy_skin|sensitivity_to_smell|skin_rash,Skin Allergy
+body_ache|chills|fever|headache|nasal_congestion|sore_throat,Influenza
+diarrhea|fever|nausea|stomach_pain|throbbing_headache|vomiting,Food Poisoning
+bloating|fatigue|frequent_urination|stomach_pain,Food Intolerance
+dry_mouth|excessive_thirst|headache|weakness,Dehydration
+fever|frequent_urination|urinary_burning,Urinary Tract Infection
+cough|facial_pressure|fever|nasal_congestion|runny_nose|sensitivity_to_smell,Sinusitis
+headache|runny_nose|sneezing|sore_throat,Common Cold
+fever|nausea|vomiting,Gastroenteritis
+dry_skin|fatigue|hair_loss,Hypothyroidism
+frequent_urination|headache|nasal_congestion|runny_nose|sneezing,Allergic Rhinitis
+headache|itchy_skin|nasal_congestion|runny_nose|sneezing,Common Cold
+acid_reflux|chest_discomfort|cough|fatigue|fever|sore_throat,Bronchitis
+diarrhea|dry_mouth|fatigue|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+dry_skin|headache|itchy_eyes|light_sensitivity|runny_nose|sneezing,Allergic Rhinitis
+dizziness|light_sensitivity|throbbing_headache,Migraine
+cough|dizziness|fatigue|pale_skin|stomach_pain,Anemia
+bloating|chest_discomfort|heartburn|nausea|stomach_pain,Acid Reflux
+blurred_vision|dry_mouth|excessive_thirst|fatigue|frequent_urination|hair_loss|weakness,Diabetes
+headache|heartburn|itchy_eyes|nasal_congestion|sneezing,Allergic Rhinitis
+dry_skin|fatigue|itchy_skin|weakness,Dermatitis
+excessive_thirst|fatigue|frequent_urination,Diabetes
+blurred_vision|excessive_thirst|fatigue|weakness,Diabetes
+cold_sensitivity|difficulty_sleeping|fatigue|headache|restlessness,Insomnia
+diarrhea|dry_skin|fever|nausea|stomach_pain|vomiting,Food Poisoning
+blurred_vision|difficulty_sleeping|headache|restlessness|vomiting|weakness,Insomnia
+difficulty_sleeping|dry_mouth|fatigue|restlessness|weakness,Insomnia
+cough|dizziness|fatigue|headache|light_sensitivity|nausea,Migraine
+difficulty_sleeping|fatigue|restlessness,Tension Headache
+cough|fatigue|fever|headache|nasal_congestion|runny_nose|sneezing|sore_throat,Common Cold
+dry_skin|fatigue|frequent_urination|urinary_burning,Urinary Tract Infection
+difficulty_sleeping|dizziness|fatigue|headache|urinary_burning,Tension Headache
+dizziness|dry_skin|fatigue|itchy_skin,Skin Allergy
+fatigue|headache|restlessness,Insomnia
+dizziness|fatigue|shortness_of_breath|weakness,Anemia
+chills|cough|fever|shortness_of_breath,Pneumonia
+chest_discomfort|chills|cold_sensitivity|fatigue|shortness_of_breath,Bronchitis
+body_ache|chills|cough|fever|headache|sore_throat|throbbing_headache,Influenza
+bloating|excessive_thirst|fatigue|headache|nausea|stomach_pain,Food Intolerance
+cough|fatigue|headache|runny_nose|sneezing|sore_throat,Common Cold
+fatigue|headache|restlessness,Tension Headache
+cold_sensitivity|difficulty_sleeping|dry_skin|fatigue|hair_loss|weakness,Hypothyroidism
+cold_sensitivity|fatigue|itchy_skin|restlessness|skin_rash,Dermatitis
+cold_sensitivity|diarrhea|dry_skin|fatigue|itchy_skin|skin_rash,Dermatitis
+fatigue|itchy_skin|skin_rash,Skin Allergy
+difficulty_sleeping|facial_pressure|headache|nasal_congestion|runny_nose,Sinusitis
+dizziness|excessive_thirst|fatigue|headache|restlessness,Tension Headache
+acid_reflux|bloating|cold_sensitivity|nausea|stomach_pain,Acid Reflux
+dizziness|facial_pressure|fever|headache|nasal_congestion|sensitivity_to_smell|throbbing_headache,Sinusitis
+chills|cough|fever,Pneumonia
+chest_discomfort|chills|cough|fatigue|fever|shortness_of_breath,Pneumonia
+fatigue|fever|frequent_urination|restlessness|skin_rash|stomach_pain|urinary_urgency,Urinary Tract Infection
+fatigue|frequent_urination|pale_skin|urinary_urgency,Urinary Tract Infection
+body_ache|chills|headache|sore_throat,Influenza
+fatigue|fever|frequent_urination|stomach_pain|throbbing_headache|urinary_burning|urinary_urgency,Urinary Tract Infection
+chills|cough|fever|sore_throat,Influenza
+dizziness|dry_mouth|fatigue|weakness,Dehydration
+dizziness|fatigue|headache|itchy_eyes|light_sensitivity|nausea|throbbing_headache,Migraine
+blurred_vision|dry_mouth|excessive_thirst|frequent_urination|weakness,Diabetes
+body_ache|chills|cough|fatigue|vomiting,Influenza
+acid_reflux|diarrhea|nausea|stomach_pain,Acid Reflux
+dizziness|fatigue|pale_skin|urinary_urgency|weakness,Anemia
+chest_discomfort|cough|fatigue|shortness_of_breath,Bronchitis
+body_ache|chills|cough|excessive_thirst|fatigue|fever|headache,Influenza
+bloating|difficulty_sleeping|hair_loss|headache|restlessness,Insomnia
+excessive_thirst|facial_pressure|headache|itchy_eyes|nasal_congestion|sneezing,Allergic Rhinitis
+bloating|heartburn|stomach_pain,Acid Reflux
+blurred_vision|dry_mouth|dry_skin|frequent_urination,Diabetes
+chills|cough|fatigue|shortness_of_breath,Pneumonia
+fatigue|light_sensitivity|nausea|throbbing_headache,Migraine
+chills|cough|diarrhea|fever|shortness_of_breath|throbbing_headache,Pneumonia
+bloating|fatigue|nausea|stomach_pain,Food Intolerance
+diarrhea|fever|nausea|sore_throat|vomiting|weakness,Food Poisoning
+headache|itchy_eyes|nasal_congestion|sneezing,Allergic Rhinitis
+body_ache|chills|cough|fatigue|fever|headache|skin_rash|sore_throat,Influenza
+dry_skin|fatigue|itchy_skin|skin_rash|urinary_burning,Skin Allergy
+chest_discomfort|dry_skin|fatigue|itchy_skin|skin_rash,Dermatitis
+body_ache|cold_sensitivity|dry_skin|fatigue|hair_loss|weakness,Hypothyroidism
+bloating|diarrhea|fatigue|stomach_pain|urinary_urgency,Food Intolerance
+chest_discomfort|dry_skin|fatigue|itchy_eyes|skin_rash,Skin Allergy
+dizziness|fatigue|heartburn|pale_skin,Anemia
+blurred_vision|facial_pressure|headache|itchy_skin|nasal_congestion|sensitivity_to_smell,Sinusitis
+dry_mouth|excessive_thirst|fatigue|light_sensitivity|weakness,Dehydration
+chest_discomfort|cough|shortness_of_breath|sore_throat,Bronchitis
+body_ache|chills|fever|headache|sore_throat,Influenza
+acid_reflux|bloating|heartburn|stomach_pain|urinary_urgency,Acid Reflux
+cold_sensitivity|fatigue|hair_loss|urinary_urgency,Hypothyroidism
+fever|headache|nasal_congestion|sensitivity_to_smell,Sinusitis
+fatigue|nasal_congestion|runny_nose|sneezing|sore_throat,Common Cold
+dry_skin|fatigue|hair_loss|itchy_skin|skin_rash,Skin Allergy
+fatigue|shortness_of_breath|weakness,Anemia
+facial_pressure|nasal_congestion|pale_skin|sensitivity_to_smell,Sinusitis
+dry_skin|fatigue|itchy_skin|restlessness|skin_rash,Skin Allergy
+fatigue|fever|frequent_urination|urinary_urgency,Urinary Tract Infection
+fatigue|fever|frequent_urination|urinary_burning,Urinary Tract Infection
+body_ache|chills|cough|fatigue|fever|headache|sore_throat|urinary_burning,Influenza
+acid_reflux|dry_skin|fatigue|itchy_skin|skin_rash,Skin Allergy
+diarrhea|fatigue|fever|itchy_skin|nausea|stomach_pain|vomiting,Gastroenteritis
+dizziness|fatigue|headache|light_sensitivity|nausea|pale_skin|throbbing_headache,Migraine
+blurred_vision|dry_skin|fatigue|skin_rash,Skin Allergy
+bloating|fatigue|headache|nasal_congestion|sneezing|sore_throat,Common Cold
+difficulty_sleeping|dizziness|fatigue|nasal_congestion,Tension Headache
+cold_sensitivity|fatigue|weakness,Hypothyroidism
+chest_discomfort|chills|fatigue|fever|hair_loss|shortness_of_breath,Pneumonia
+body_ache|chills|facial_pressure|fatigue|headache|runny_nose|sore_throat,Influenza
+cough|fatigue|nasal_congestion|sneezing|sore_throat,Common Cold
+dry_skin|fatigue|itchy_skin|skin_rash|sneezing|throbbing_headache,Skin Allergy
+dizziness|facial_pressure|headache|nasal_congestion|runny_nose|urinary_burning,Sinusitis
+headache|runny_nose|sneezing,Common Cold
+dizziness|fatigue|headache|light_sensitivity|nausea|throbbing_headache,Migraine
+body_ache|difficulty_sleeping|dry_skin|fatigue|itchy_skin|skin_rash,Dermatitis
+acid_reflux|bloating|heartburn|restlessness,Acid Reflux
+cold_sensitivity|fever|headache|nasal_congestion|runny_nose|sneezing,Sinusitis
+dizziness|fatigue|pale_skin|weakness,Anemia
+dizziness|excessive_thirst|weakness,Dehydration
+blurred_vision|excessive_thirst|fatigue|frequent_urination|sensitivity_to_smell,Diabetes
+difficulty_sleeping|dizziness|headache|vomiting,Tension Headache
+bloating|dizziness|fatigue|headache,Tension Headache
+dizziness|dry_mouth|dry_skin|headache,Dehydration
+difficulty_sleeping|dizziness|fatigue|headache|skin_rash,Tension Headache
+chest_discomfort|cough|headache|sore_throat,Bronchitis
+cough|fatigue|fever|shortness_of_breath|sore_throat,Bronchitis
+difficulty_sleeping|fatigue|headache|restlessness|weakness,Insomnia
+headache|nasal_congestion|runny_nose|sneezing,Allergic Rhinitis
+blurred_vision|dry_mouth|frequent_urination|weakness,Diabetes
+dry_mouth|excessive_thirst|fever|frequent_urination,Diabetes
+cough|fatigue|headache|runny_nose|sneezing,Common Cold
+cold_sensitivity|dry_mouth|dry_skin|hair_loss|weakness,Hypothyroidism
+dizziness|fatigue|sneezing|weakness,Anemia
+bloating|difficulty_sleeping|dizziness|fatigue|headache|restlessness,Tension Headache
+diarrhea|fever|light_sensitivity|stomach_pain|vomiting|weakness,Food Poisoning
+chest_discomfort|cough|fatigue|fever|itchy_eyes,Bronchitis
+acid_reflux|cough|heartburn|nausea|stomach_pain,Acid Reflux
+chest_discomfort|dry_skin|fatigue|itchy_skin|skin_rash,Skin Allergy
+body_ache|diarrhea|fatigue|nausea|vomiting,Gastroenteritis
+diarrhea|fever|nausea|runny_nose|vomiting,Food Poisoning
+fatigue|fever|urinary_burning|urinary_urgency,Urinary Tract Infection
+difficulty_sleeping|dizziness|fatigue|headache|itchy_skin|restlessness,Tension Headache
+cough|hair_loss|headache|nasal_congestion|runny_nose|sneezing,Common Cold
+blurred_vision|dry_mouth|excessive_thirst|fatigue|frequent_urination,Diabetes
+acid_reflux|fatigue|headache|runny_nose|sneezing|sore_throat,Common Cold
+dizziness|fatigue|pale_skin|shortness_of_breath|weakness,Anemia
+bloating|diarrhea|fatigue|headache|heartburn|stomach_pain,Food Intolerance
+bloating|chills|dizziness|pale_skin|shortness_of_breath|weakness,Anemia
+difficulty_sleeping|fatigue|fever|headache|restlessness|weakness,Insomnia
+fever|headache|nausea|stomach_pain|vomiting,Gastroenteritis
+dizziness|fatigue|heartburn|pale_skin|weakness,Anemia
+bloating|diarrhea|fatigue|hair_loss|nausea|stomach_pain,Food Intolerance
+cold_sensitivity|dry_skin|fatigue|hair_loss|nasal_congestion|weakness,Hypothyroidism
+difficulty_sleeping|dizziness|fatigue|headache|restlessness,Insomnia
+dizziness|headache|stomach_pain|weakness,Dehydration
+fatigue|runny_nose|sneezing|sore_throat|vomiting,Common Cold
+chest_discomfort|cough|fever|weakness,Bronchitis
+bloating|headache|light_sensitivity|nausea|throbbing_headache,Migraine
+fatigue|restlessness|shortness_of_breath|weakness,Anemia
+dry_skin|fatigue|itchy_skin|skin_rash,Dermatitis
+difficulty_sleeping|headache|restlessness|weakness,Insomnia
+cold_sensitivity|dizziness|fever|pale_skin|shortness_of_breath|weakness,Anemia
+nausea|stomach_pain|vomiting,Food Poisoning
+bloating|diarrhea|fatigue|heartburn|stomach_pain,Food Intolerance
+chest_discomfort|cough|dry_mouth|fatigue|fever,Bronchitis
+dry_skin|fatigue|skin_rash|sore_throat,Skin Allergy
+blurred_vision|excessive_thirst|fatigue|frequent_urination|weakness,Diabetes
+acid_reflux|dizziness|dry_mouth|excessive_thirst|fatigue|headache|weakness,Dehydration
+fatigue|headache|light_sensitivity|nausea|sensitivity_to_smell|throbbing_headache,Migraine
+dry_mouth|dry_skin|fatigue|itchy_skin,Skin Allergy
+diarrhea|fever|nasal_congestion|nausea|vomiting|weakness,Food Poisoning
+blurred_vision|excessive_thirst|frequent_urination|weakness,Diabetes
+chest_discomfort|dizziness|dry_mouth|headache|weakness,Dehydration
+cough|headache|itchy_eyes|runny_nose|sneezing,Allergic Rhinitis
+diarrhea|nausea|sore_throat|stomach_pain|weakness,Food Poisoning
+bloating|cold_sensitivity|dry_skin|fatigue|hair_loss|weakness,Hypothyroidism
+dizziness|fatigue|headache|pale_skin|shortness_of_breath|weakness,Anemia
+fatigue|runny_nose|sneezing|sore_throat,Common Cold
+chest_discomfort|cough|fever,Bronchitis
+difficulty_sleeping|dizziness|fatigue|restlessness|throbbing_headache,Tension Headache
+dizziness|facial_pressure|nausea|throbbing_headache,Migraine
+fever|frequent_urination|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+diarrhea|dry_mouth|fever|nausea|vomiting|weakness,Food Poisoning
+body_ache|chest_discomfort|chills|cough|fatigue|fever|shortness_of_breath,Pneumonia
+chills|cough|fatigue|fever|headache|sore_throat,Influenza
+diarrhea|fever|frequent_urination|nausea|sensitivity_to_smell|vomiting|weakness,Food Poisoning
+dry_mouth|excessive_thirst|headache|nasal_congestion|weakness,Dehydration
+cough|fatigue|itchy_skin|skin_rash,Skin Allergy
+chest_discomfort|chills|cough|excessive_thirst|fatigue|fever|shortness_of_breath,Pneumonia
+difficulty_sleeping|headache|restlessness,Tension Headache
+bloating|diarrhea|excessive_thirst|fatigue|nausea|stomach_pain,Food Intolerance
+diarrhea|difficulty_sleeping|dizziness|fatigue,Tension Headache
+difficulty_sleeping|fatigue|restlessness|weakness,Insomnia
+excessive_thirst|facial_pressure|fever|headache|nasal_congestion|runny_nose|sensitivity_to_smell|skin_rash,Sinusitis
+cold_sensitivity|dry_skin|facial_pressure|hair_loss|weakness,Hypothyroidism
+diarrhea|fever|heartburn|nausea|stomach_pain|vomiting,Food Poisoning
+bloating|chest_discomfort|fatigue|stomach_pain,Food Intolerance
+diarrhea|fatigue|nausea|stomach_pain|vomiting,Gastroenteritis
+body_ache|nasal_congestion|sneezing|sore_throat,Common Cold
+acid_reflux|heartburn|nausea,Acid Reflux
+chest_discomfort|cough|facial_pressure|fatigue|shortness_of_breath|sore_throat,Bronchitis
+difficulty_sleeping|fatigue|headache,Insomnia
+cough|fatigue|sore_throat|weakness,Bronchitis
+cough|nasal_congestion|runny_nose|sneezing|sore_throat,Common Cold
+bloating|diarrhea|difficulty_sleeping|fatigue|stomach_pain,Food Intolerance
+cough|fatigue|runny_nose|sore_throat,Common Cold
+cough|fatigue|shortness_of_breath,Pneumonia
+headache|itchy_eyes|nasal_congestion|runny_nose|sneezing|throbbing_headache,Allergic Rhinitis
+bloating|diarrhea|nausea|sensitivity_to_smell|stomach_pain,Food Intolerance
+bloating|facial_pressure|fever|headache|nasal_congestion|runny_nose,Sinusitis
+diarrhea|fatigue|fever|frequent_urination|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+bloating|difficulty_sleeping|dizziness|fatigue|pale_skin|shortness_of_breath,Anemia
+fever|frequent_urination|headache|nasal_congestion|runny_nose|sensitivity_to_smell,Sinusitis
+diarrhea|fatigue|stomach_pain,Food Intolerance
+dry_skin|fatigue|frequent_urination|itchy_skin|skin_rash,Dermatitis
+dizziness|fatigue|light_sensitivity|shortness_of_breath|throbbing_headache,Migraine
+chills|fatigue|restlessness|weakness,Insomnia
+dizziness|fatigue|itchy_skin|pale_skin|shortness_of_breath|stomach_pain|weakness,Anemia
+cough|fatigue|frequent_urination|urinary_burning,Urinary Tract Infection
+chest_discomfort|cough|fatigue|fever|shortness_of_breath,Pneumonia
+cough|fatigue|headache|nasal_congestion|runny_nose|sneezing|sore_throat|vomiting,Common Cold
+body_ache|dry_mouth|headache|light_sensitivity|nausea|throbbing_headache,Migraine
+diarrhea|fever|light_sensitivity|nausea|stomach_pain|vomiting|weakness,Food Poisoning
+acid_reflux|bloating|cough|stomach_pain,Acid Reflux
+diarrhea|difficulty_sleeping|dry_skin|fever|stomach_pain|vomiting,Food Poisoning
+diarrhea|fatigue|light_sensitivity|nausea|vomiting,Gastroenteritis
+chest_discomfort|chills|cough|fatigue|fever|frequent_urination|shortness_of_breath|sneezing,Pneumonia
+chills|cough|headache|nasal_congestion|runny_nose|sore_throat,Common Cold
+blurred_vision|dry_mouth|excessive_thirst|fatigue|frequent_urination|nausea|weakness,Diabetes
+cold_sensitivity|dry_skin|fatigue|headache|weakness,Hypothyroidism
+bloating|hair_loss|stomach_pain|vomiting|weakness,Food Poisoning
+diarrhea|light_sensitivity|stomach_pain|vomiting,Gastroenteritis
+bloating|heartburn|nausea|stomach_pain|urinary_burning,Acid Reflux
+dizziness|dry_mouth|excessive_thirst|fatigue|headache|weakness,Dehydration
+diarrhea|fever|vomiting|weakness,Food Poisoning
+blurred_vision|dry_mouth|excessive_thirst|fatigue|frequent_urination|itchy_eyes,Diabetes
+fatigue|headache|nasal_congestion|runny_nose|sneezing|sore_throat,Common Cold
+blurred_vision|facial_pressure|nasal_congestion|sensitivity_to_smell,Sinusitis
+diarrhea|nasal_congestion|nausea|stomach_pain|vomiting|weakness,Food Poisoning
+chest_discomfort|chills|cough|fatigue|fever|frequent_urination|shortness_of_breath,Pneumonia
+diarrhea|dry_skin|fatigue|itchy_skin|skin_rash,Dermatitis
+dry_skin|fatigue|itchy_skin|pale_skin,Dermatitis
+blurred_vision|difficulty_sleeping|headache|restlessness|weakness,Insomnia
+bloating|nausea|stomach_pain,Food Intolerance
+fatigue|fever|frequent_urination|sensitivity_to_smell|stomach_pain|urinary_urgency,Urinary Tract Infection
+facial_pressure|headache|runny_nose|sensitivity_to_smell,Sinusitis
+diarrhea|nausea|sneezing|stomach_pain,Food Poisoning
+dry_skin|fatigue|itchy_skin|light_sensitivity|skin_rash,Dermatitis
+dizziness|pale_skin|shortness_of_breath|weakness,Anemia
+headache|itchy_eyes|runny_nose|skin_rash,Allergic Rhinitis
+chest_discomfort|fatigue|pale_skin|sore_throat,Bronchitis
+blurred_vision|dry_mouth|dry_skin|excessive_thirst|frequent_urination,Diabetes
+diarrhea|nausea|stomach_pain|throbbing_headache|vomiting|weakness,Food Poisoning
+chest_discomfort|fatigue|fever|shortness_of_breath|sneezing,Bronchitis
+dizziness|fatigue|headache|pale_skin|shortness_of_breath,Anemia
+excessive_thirst|fatigue|frequent_urination|light_sensitivity|weakness,Diabetes
+cough|facial_pressure|headache|nasal_congestion|runny_nose,Sinusitis
+dry_mouth|headache|weakness,Dehydration
+dizziness|dry_mouth|excessive_thirst|fatigue|headache|urinary_urgency|weakness,Dehydration
+blurred_vision|fatigue|fever|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+cold_sensitivity|diarrhea|sensitivity_to_smell|vomiting|weakness,Food Poisoning
+chest_discomfort|fatigue|fever|shortness_of_breath,Bronchitis
+fever|headache|nasal_congestion|runny_nose|sensitivity_to_smell|stomach_pain,Sinusitis
+dry_skin|facial_pressure|fever|headache|runny_nose,Sinusitis
+bloating|chills|diarrhea|fatigue|nausea|stomach_pain,Food Intolerance
+body_ache|chills|fatigue|fever,Influenza
+cough|excessive_thirst|fatigue|fever|shortness_of_breath,Pneumonia
+facial_pressure|fever|headache|nasal_congestion|sensitivity_to_smell,Sinusitis
+dry_mouth|fatigue|weakness,Dehydration
+body_ache|chills|cough|fatigue|fever|hair_loss|headache|sneezing|sore_throat,Influenza
+acid_reflux|heartburn|nausea|pale_skin,Acid Reflux
+fatigue|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+fatigue|heartburn|itchy_skin|skin_rash,Skin Allergy
+headache|itchy_eyes|nasal_congestion|runny_nose|sneezing|throbbing_headache|weakness,Allergic Rhinitis
+blurred_vision|difficulty_sleeping|fatigue|headache|restlessness|weakness,Insomnia
+fatigue|frequent_urination|hair_loss|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+blurred_vision|dry_mouth|excessive_thirst|weakness,Diabetes
+body_ache|chills|cough|fatigue|fever|headache|sensitivity_to_smell|sore_throat|vomiting,Influenza
+cough|dry_skin|fatigue|headache|runny_nose|sore_throat|vomiting,Common Cold
+chest_discomfort|cough|fatigue|fever|shortness_of_breath|sore_throat|urinary_burning,Bronchitis
+diarrhea|fatigue|fever|nausea|restlessness|vomiting,Gastroenteritis
+diarrhea|fever|nausea|stomach_pain,Food Poisoning
+chills|cough|difficulty_sleeping|fatigue|fever|headache|shortness_of_breath,Pneumonia
+dry_skin|fatigue|itchy_skin|urinary_burning,Dermatitis
+dry_skin|fatigue|itchy_skin|urinary_burning,Skin Allergy
+fatigue|itchy_skin|nausea|skin_rash,Dermatitis
+chest_discomfort|cough|fever|pale_skin,Pneumonia
+cough|nasal_congestion|nausea|runny_nose|sore_throat,Common Cold
+chest_discomfort|fatigue|shortness_of_breath,Bronchitis
+bloating|cough|runny_nose|sneezing,Common Cold
+acid_reflux|cough|heartburn|nausea|stomach_pain|throbbing_headache,Acid Reflux
+dry_skin|fatigue|itchy_skin|throbbing_headache,Skin Allergy
+dizziness|fatigue|headache|light_sensitivity|stomach_pain|throbbing_headache,Migraine
+difficulty_sleeping|dizziness|fatigue|headache|itchy_eyes|restlessness,Tension Headache
+dizziness|dry_mouth|fatigue|heartburn|weakness,Dehydration
+fatigue|headache|restlessness|throbbing_headache,Insomnia
+dizziness|dry_mouth|headache|weakness,Dehydration
+itchy_eyes|nasal_congestion|runny_nose|sneezing|weakness,Allergic Rhinitis
+cold_sensitivity|dry_skin|fatigue|itchy_skin,Skin Allergy
+cough|diarrhea|fever|nausea|vomiting|weakness,Food Poisoning
+difficulty_sleeping|dry_skin|fatigue|headache|restlessness|weakness,Insomnia
+diarrhea|facial_pressure|fever|headache|nausea|vomiting|weakness,Food Poisoning
+dizziness|fatigue|headache|light_sensitivity|throbbing_headache,Migraine
+fatigue|itchy_skin|light_sensitivity|skin_rash,Skin Allergy
+chills|dizziness|fatigue|headache|light_sensitivity|throbbing_headache,Migraine
+blurred_vision|facial_pressure|headache|nasal_congestion|runny_nose|sensitivity_to_smell,Sinusitis
+fever|nausea|stomach_pain|vomiting,Gastroenteritis
+cough|fatigue|fever|sore_throat,Bronchitis
+chest_discomfort|fatigue|frequent_urination|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+acid_reflux|bloating|headache|heartburn|stomach_pain,Acid Reflux
+frequent_urination|stomach_pain|urinary_urgency,Urinary Tract Infection
+facial_pressure|headache|runny_nose,Sinusitis
+cold_sensitivity|dry_skin|fatigue|hair_loss,Hypothyroidism
+dry_skin|fatigue|itchy_skin|skin_rash|sore_throat,Skin Allergy
+fever|nausea|stomach_pain|vomiting,Food Poisoning
+diarrhea|fever|nausea|vomiting|weakness,Food Poisoning
+dizziness|itchy_eyes|nasal_congestion|sneezing,Allergic Rhinitis
+diarrhea|dry_skin|fatigue|hair_loss|itchy_skin|skin_rash,Skin Allergy
+fatigue|frequent_urination|nausea|urinary_burning|weakness,Urinary Tract Infection
+fever|frequent_urination|runny_nose|urinary_burning|urinary_urgency,Urinary Tract Infection
+diarrhea|heartburn|nausea|sneezing|stomach_pain,Food Intolerance
+difficulty_sleeping|fatigue|pale_skin|shortness_of_breath|weakness,Anemia
+blurred_vision|dizziness|dry_mouth|excessive_thirst|frequent_urination,Diabetes
+dry_skin|fatigue|fever|itchy_skin|skin_rash,Dermatitis
+chest_discomfort|fatigue|fever,Bronchitis
+chest_discomfort|fatigue|fever|shortness_of_breath|sore_throat,Bronchitis
+diarrhea|stomach_pain|weakness,Food Poisoning
+headache|nasal_congestion|runny_nose|shortness_of_breath,Sinusitis
+dizziness|fatigue|headache|nausea|restlessness,Tension Headache
+diarrhea|fatigue|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+fatigue|fever|frequent_urination|itchy_eyes|urinary_urgency,Urinary Tract Infection
+dizziness|fatigue|frequent_urination|stomach_pain|urinary_burning,Urinary Tract Infection
+dry_skin|fatigue|itchy_skin|skin_rash|stomach_pain,Dermatitis
+dry_skin|fatigue|itchy_skin|restlessness,Skin Allergy
+acid_reflux|nausea|stomach_pain,Acid Reflux
+chest_discomfort|fever|shortness_of_breath,Pneumonia
+dry_skin|fatigue|itchy_skin|sensitivity_to_smell|urinary_burning,Skin Allergy
+chest_discomfort|cough|fatigue|sore_throat,Bronchitis
+cold_sensitivity|fatigue|pale_skin|weakness,Hypothyroidism
+cough|facial_pressure|fever|headache,Sinusitis
+chills|fever|itchy_skin|sensitivity_to_smell|shortness_of_breath,Pneumonia
+dizziness|fatigue|headache|weakness,Dehydration
+dizziness|facial_pressure|fatigue|headache|light_sensitivity|nausea|throbbing_headache,Migraine
+fatigue|headache|itchy_skin|light_sensitivity|sore_throat|throbbing_headache,Migraine
+diarrhea|fatigue|itchy_skin|skin_rash,Dermatitis
+diarrhea|nausea|stomach_pain,Gastroenteritis
+chest_discomfort|cough|fatigue|shortness_of_breath|sneezing,Bronchitis
+cough|fatigue|fever|hair_loss,Pneumonia
+chills|dizziness|fatigue|pale_skin|urinary_burning|weakness,Anemia
+dizziness|fatigue|light_sensitivity|nausea|sore_throat|throbbing_headache,Migraine
+dry_skin|fatigue|heartburn|nasal_congestion|skin_rash,Dermatitis
+diarrhea|dry_skin|nausea|stomach_pain,Gastroenteritis
+dizziness|headache|weakness,Dehydration
+chills|cough|shortness_of_breath,Pneumonia
+dry_skin|fatigue|skin_rash|vomiting,Skin Allergy
+cough|headache|nasal_congestion|runny_nose|sneezing|sore_throat,Common Cold
+body_ache|chills|fatigue|fever|headache|sore_throat|urinary_burning,Influenza
+blurred_vision|excessive_thirst|frequent_urination|shortness_of_breath|weakness,Diabetes
+fatigue|fever|frequent_urination|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+body_ache|fatigue|headache|restlessness,Insomnia
+acid_reflux|bloating|heartburn|nausea|vomiting,Acid Reflux
+blurred_vision|cold_sensitivity|frequent_urination|shortness_of_breath|weakness,Diabetes
+diarrhea|stomach_pain|vomiting|weakness,Food Poisoning
+cough|difficulty_sleeping|fatigue|headache|restlessness,Tension Headache
+dry_skin|fatigue|itchy_skin|skin_rash|sneezing,Skin Allergy
+blurred_vision|dry_mouth|excessive_thirst|frequent_urination|itchy_skin|weakness,Diabetes
+cold_sensitivity|facial_pressure|headache|nasal_congestion|runny_nose|sensitivity_to_smell,Sinusitis
+dry_skin|fatigue|sensitivity_to_smell|skin_rash,Skin Allergy
+dry_skin|facial_pressure|fatigue|itchy_skin|skin_rash,Skin Allergy
+diarrhea|nausea|vomiting|weakness,Food Poisoning
+facial_pressure|fatigue|itchy_skin|skin_rash,Dermatitis
+dizziness|fatigue|pale_skin|shortness_of_breath|stomach_pain|weakness,Anemia
+dry_skin|fatigue|itchy_skin,Skin Allergy
+facial_pressure|fever|headache|nasal_congestion,Sinusitis
+itchy_eyes|nasal_congestion|restlessness|runny_nose|sneezing,Allergic Rhinitis
+blurred_vision|dry_mouth|fatigue|frequent_urination|weakness,Diabetes
+heartburn|itchy_eyes|nasal_congestion|runny_nose,Allergic Rhinitis
+bloating|cold_sensitivity|diarrhea|fatigue|nausea,Food Intolerance
+difficulty_sleeping|dry_mouth|fatigue|headache|restlessness|weakness,Insomnia
+dry_skin|headache|itchy_eyes|nasal_congestion|runny_nose|sneezing,Allergic Rhinitis
+acid_reflux|dry_skin|fatigue|weakness,Hypothyroidism
+fatigue|itchy_skin|restlessness|skin_rash,Dermatitis
+bloating|cough|fatigue|nausea|stomach_pain,Food Intolerance
+body_ache|fatigue|fever|heartburn|sore_throat,Influenza
+cough|difficulty_sleeping|headache|restlessness,Insomnia
+headache|itchy_eyes|nasal_congestion|sneezing|sore_throat,Allergic Rhinitis
+cold_sensitivity|dry_mouth|dry_skin|fatigue|weakness,Hypothyroidism
+difficulty_sleeping|dizziness|dry_mouth|excessive_thirst|fatigue|headache|weakness,Dehydration
+dizziness|dry_mouth|excessive_thirst,Dehydration
+difficulty_sleeping|fatigue|headache|restlessness|sensitivity_to_smell|weakness,Insomnia
+chest_discomfort|cough|facial_pressure|shortness_of_breath,Pneumonia
+diarrhea|fatigue|nausea,Gastroenteritis
+cough|dizziness|fatigue|pale_skin|shortness_of_breath,Anemia
+dizziness|dry_mouth|fatigue|vomiting,Dehydration
+diarrhea|fatigue|fever|nausea,Gastroenteritis
+cold_sensitivity|dry_skin|fatigue|hair_loss|runny_nose|weakness,Hypothyroidism
+chest_discomfort|fatigue|itchy_skin|skin_rash,Dermatitis
+difficulty_sleeping|fatigue|headache|restlessness|sneezing|weakness,Insomnia
+dry_skin|fatigue|runny_nose|skin_rash,Skin Allergy
+fatigue|frequent_urination|itchy_skin|nasal_congestion|skin_rash,Skin Allergy
+cold_sensitivity|facial_pressure|fever|nasal_congestion|runny_nose|sensitivity_to_smell,Sinusitis
+cold_sensitivity|fatigue|hair_loss,Hypothyroidism
+blurred_vision|dry_mouth|excessive_thirst|frequent_urination|stomach_pain|weakness,Diabetes
+body_ache|chills|cough|fatigue|sore_throat,Influenza
+chills|dizziness|fatigue|pale_skin|shortness_of_breath|weakness,Anemia
+fatigue|nausea|stomach_pain|vomiting,Gastroenteritis
+bloating|blurred_vision|diarrhea|fatigue|stomach_pain,Food Intolerance
+chest_discomfort|fatigue|headache|restlessness|weakness,Insomnia
+difficulty_sleeping|headache|light_sensitivity|restlessness|weakness,Insomnia
+fatigue|sore_throat|stomach_pain|urinary_burning|urinary_urgency,Urinary Tract Infection
+dry_skin|fatigue|sore_throat|weakness,Hypothyroidism
+chills|cough|fatigue|fever|shortness_of_breath,Pneumonia
+cough|fatigue|sore_throat,Bronchitis
+difficulty_sleeping|fatigue|headache|heartburn|restlessness|weakness,Insomnia
+headache|nasal_congestion|runny_nose|sneezing,Common Cold
+facial_pressure|nasal_congestion|runny_nose,Sinusitis
+chest_discomfort|chills|fatigue|fever|shortness_of_breath,Pneumonia
+diarrhea|fatigue|fever|nausea|vomiting,Gastroenteritis
+dry_mouth|headache|light_sensitivity|throbbing_headache,Migraine
+diarrhea|fatigue|fever|nausea|throbbing_headache,Gastroenteritis
+diarrhea|fatigue|fever|nausea|stomach_pain,Gastroenteritis
+chest_discomfort|headache|itchy_eyes|runny_nose|sensitivity_to_smell,Allergic Rhinitis
+fatigue|itchy_skin|skin_rash,Dermatitis
+dry_skin|fatigue|itchy_skin|nasal_congestion,Skin Allergy
+bloating|diarrhea|fatigue|pale_skin,Food Intolerance
+chills|fatigue|fever|itchy_skin|sore_throat,Influenza
+cough|facial_pressure|fatigue|headache|runny_nose|sore_throat,Common Cold
+difficulty_sleeping|restlessness|weakness,Insomnia
+bloating|diarrhea|fatigue|nausea|stomach_pain|throbbing_headache,Food Intolerance
+cough|fatigue|fever|nausea|skin_rash|stomach_pain|vomiting,Gastroenteritis
+chest_discomfort|cough|fever|shortness_of_breath,Pneumonia
+cold_sensitivity|dry_skin|fatigue|hair_loss|nasal_congestion,Hypothyroidism
+chest_discomfort|chills|cough|fever|urinary_urgency,Pneumonia
+fatigue|heartburn|pale_skin|shortness_of_breath|weakness,Anemia
+difficulty_sleeping|frequent_urination|headache|restlessness|weakness,Insomnia
+dizziness|dry_mouth|excessive_thirst|headache|weakness,Dehydration
+difficulty_sleeping|dizziness|dry_skin|fatigue|headache|restlessness,Tension Headache
+blurred_vision|excessive_thirst|frequent_urination|sensitivity_to_smell|weakness,Diabetes
+dizziness|headache|light_sensitivity|throbbing_headache,Migraine
+fever|headache|nasal_congestion|runny_nose,Sinusitis
+acid_reflux|bloating|facial_pressure|heartburn|stomach_pain,Acid Reflux
+dizziness|fatigue|pale_skin|urinary_burning|weakness,Anemia
+dizziness|light_sensitivity|pale_skin|throbbing_headache,Migraine
+facial_pressure|fever|headache|nasal_congestion|vomiting,Sinusitis
+acid_reflux|chills|cough|fatigue|fever|shortness_of_breath,Pneumonia
+cough|excessive_thirst|fatigue|sensitivity_to_smell|shortness_of_breath|sore_throat,Bronchitis
+body_ache|cold_sensitivity|dry_skin|fatigue|hair_loss,Hypothyroidism
+diarrhea|fatigue|stomach_pain|vomiting,Gastroenteritis
+excessive_thirst|fatigue|frequent_urination|weakness,Diabetes
+dry_skin|fatigue|skin_rash|weakness,Dermatitis
+itchy_eyes|nasal_congestion|runny_nose|sneezing,Allergic Rhinitis
+difficulty_sleeping|fatigue|weakness,Insomnia
+difficulty_sleeping|headache|itchy_eyes|restlessness|weakness,Insomnia
+fatigue|itchy_skin|runny_nose|skin_rash,Dermatitis
+chest_discomfort|chills|cough|fatigue|shortness_of_breath,Pneumonia
+cough|headache|nasal_congestion|runny_nose|sneezing,Common Cold
+dry_mouth|dry_skin|fatigue|hair_loss,Hypothyroidism
+bloating|diarrhea|fatigue|sore_throat|stomach_pain,Food Intolerance
+nausea|skin_rash|stomach_pain|vomiting|weakness,Food Poisoning
+body_ache|chills|cough|fatigue|headache|sore_throat,Influenza
+dizziness|dry_mouth|fatigue|headache|restlessness|weakness,Dehydration
+nasal_congestion|runny_nose|sneezing,Allergic Rhinitis
+cold_sensitivity|dry_skin|fatigue|hair_loss|light_sensitivity|weakness,Hypothyroidism
+chills|dizziness|headache|light_sensitivity|nausea|throbbing_headache,Migraine
+cough|sneezing|sore_throat,Common Cold
+chills|difficulty_sleeping|dizziness|headache,Tension Headache
+dry_skin|fatigue|fever|itchy_skin|skin_rash,Skin Allergy
+diarrhea|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+chest_discomfort|fatigue|sore_throat,Bronchitis
+dizziness|dry_mouth|excessive_thirst|facial_pressure|fatigue|headache|weakness,Dehydration
+cough|fatigue|runny_nose|sneezing,Common Cold
+dry_skin|fatigue|frequent_urination|nasal_congestion|skin_rash,Skin Allergy
+diarrhea|nausea|shortness_of_breath|stomach_pain|vomiting|weakness,Food Poisoning
+dizziness|frequent_urination|pale_skin|shortness_of_breath|weakness,Anemia
+difficulty_sleeping|headache|runny_nose|sneezing,Allergic Rhinitis
+cold_sensitivity|diarrhea|fever|nausea|stomach_pain|vomiting|weakness,Food Poisoning
+blurred_vision|dry_mouth|excessive_thirst|fatigue|frequent_urination|sneezing|weakness,Diabetes
+fever|frequent_urination|urinary_burning|urinary_urgency,Urinary Tract Infection
+fatigue|fever|shortness_of_breath,Pneumonia
+headache|nasal_congestion|nausea|sensitivity_to_smell,Sinusitis
+blurred_vision|dry_mouth|excessive_thirst|fatigue|frequent_urination|itchy_skin,Diabetes
+bloating|diarrhea|nausea|stomach_pain,Food Intolerance
+dry_skin|fatigue|itchy_skin|nasal_congestion|skin_rash,Dermatitis
+acid_reflux|bloating|heartburn|stomach_pain,Acid Reflux
+dry_mouth|excessive_thirst|fatigue|weakness,Dehydration
+cold_sensitivity|difficulty_sleeping|dry_skin|hair_loss,Hypothyroidism
+dizziness|fatigue|headache|nausea|sensitivity_to_smell|throbbing_headache,Migraine
+cough|fatigue|headache|nasal_congestion|runny_nose|sore_throat,Common Cold
+acid_reflux|bloating|heartburn,Acid Reflux
+dizziness|fatigue|hair_loss|headache|light_sensitivity|throbbing_headache,Migraine
+dizziness|fatigue|fever|frequent_urination|urinary_urgency,Urinary Tract Infection
+fatigue|fever|nausea|vomiting,Gastroenteritis
+dizziness|fatigue|frequent_urination|heartburn|pale_skin|shortness_of_breath|weakness,Anemia
+bloating|difficulty_sleeping|dizziness|fatigue,Tension Headache
+cold_sensitivity|fatigue|hair_loss|weakness,Hypothyroidism
+chest_discomfort|cough|dry_skin|fatigue|fever|sore_throat,Bronchitis
+dizziness|dry_mouth|excessive_thirst|fatigue,Dehydration
+dry_skin|fatigue|itchy_skin,Dermatitis
+body_ache|chills|cough|fatigue|fever|hair_loss|headache|sore_throat,Influenza
+dizziness|dry_skin|fatigue|headache,Tension Headache
+acid_reflux|cold_sensitivity|heartburn|nausea|stomach_pain,Acid Reflux
+cough|excessive_thirst|fatigue|fever|shortness_of_breath|sore_throat,Bronchitis
+bloating|difficulty_sleeping|headache|restlessness|weakness,Insomnia
+dry_skin|fatigue|restlessness|skin_rash,Dermatitis
+dry_skin|fatigue|itchy_skin|restlessness|skin_rash,Dermatitis
+blurred_vision|dizziness|dry_mouth|excessive_thirst|headache|nasal_congestion|weakness,Dehydration
+dry_skin|fatigue|sensitivity_to_smell|skin_rash|throbbing_headache,Dermatitis

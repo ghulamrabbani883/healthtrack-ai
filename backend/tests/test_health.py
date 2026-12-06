@@ -1,19 +1,12 @@
 
-from fastapi.testclient import TestClient
-
-from app.main import app
-
-client = TestClient(app)
-
-
-def test_root_endpoint():
+def test_root_endpoint(client):
     response = client.get("/")
 
     assert response.status_code == 200
     assert response.json()["status"] == "running"
 
 
-def test_health_endpoint():
+def test_health_endpoint(client):
     response = client.get("/api/v1/health")
 
     assert response.status_code == 200
@@ -21,4 +14,5 @@ def test_health_endpoint():
     data = response.json()
 
     assert data["status"] == "healthy"
-    assert data["application"] == "HealthTrack AI"
+    assert data["service"] == "HealthTrack AI"
+    assert data["model_loaded"] is True
