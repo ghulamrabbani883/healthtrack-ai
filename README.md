@@ -62,7 +62,7 @@ healthtrack-ai/
 │   │   ├── core/
 │   │   ├── schemas/
 │   │   ├── services/
-│   │   └── ml/
+│   │
 │   ├── data/
 │   │   ├── symptom_vocabulary.json
 │   │   └── symptoms_dataset.csv
